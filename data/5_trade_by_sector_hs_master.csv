@@ -1,0 +1,529 @@
+year,trade_direction,dimension_type,code,description,value_zmw_million
+2018,Import,HS Section,I,Live animals; animal products,1682.4237960217529
+2019,Import,HS Section,I,Live animals; animal products,2112.4324078383847
+2020,Import,HS Section,I,Live animals; animal products,2262.7584656115387
+2021,Import,HS Section,I,Live animals; animal products,3527.083857194088
+2022,Import,HS Section,I,Live animals; animal products,3367.3
+2023,Import,HS Section,I,Live animals; animal products,4598.7
+2018,Import,HS Section,II,Vegetable products,825.2560906788244
+2019,Import,HS Section,II,Vegetable products,1083.5364380241542
+2020,Import,HS Section,II,Vegetable products,1480.0763389796746
+2021,Import,HS Section,II,Vegetable products,1724.5432127798033
+2022,Import,HS Section,II,Vegetable products,1442.3
+2023,Import,HS Section,II,Vegetable products,2351.8
+2018,Import,HS Section,III,Animal or Vegetable Fats and Oils and Their Cleavage products; Prepared Edible Fats; Animal or Vegetable Waxes,781.587565348998
+2019,Import,HS Section,III,Animal or Vegetable Fats and Oils and Their Cleavage products; Prepared Edible Fats; Animal or Vegetable Waxes,1253.8392112039878
+2020,Import,HS Section,III,Animal or Vegetable Fats and Oils and Their Cleavage products; Prepared Edible Fats; Animal or Vegetable Waxes,1852.188677328597
+2021,Import,HS Section,III,Animal or Vegetable Fats and Oils and Their Cleavage products; Prepared Edible Fats; Animal or Vegetable Waxes,3487.6851545479526
+2022,Import,HS Section,III,Animal or Vegetable Fats and Oils and Their Cleavage products; Prepared Edible Fats; Animal or Vegetable Waxes,2792.5
+2023,Import,HS Section,III,Animal or Vegetable Fats and Oils and Their Cleavage products; Prepared Edible Fats; Animal or Vegetable Waxes,2580.7
+2018,Import,HS Section,IV,"Prepared foodstuffs; beverages, spirits and vinegar; tobacco and manufactured tobacco substitutes",2116.4415149672905
+2019,Import,HS Section,IV,"Prepared foodstuffs; beverages, spirits and vinegar; tobacco and manufactured tobacco substitutes",2525.426603687842
+2020,Import,HS Section,IV,"Prepared foodstuffs; beverages, spirits and vinegar; tobacco and manufactured tobacco substitutes",2884.406105684241
+2021,Import,HS Section,IV,"Prepared foodstuffs; beverages, spirits and vinegar; tobacco and manufactured tobacco substitutes",4273.659273326177
+2022,Import,HS Section,IV,"Prepared foodstuffs; beverages, spirits and vinegar; tobacco and manufactured tobacco substitutes",4365.3
+2023,Import,HS Section,IV,"Prepared foodstuffs; beverages, spirits and vinegar; tobacco and manufactured tobacco substitutes",5449.5
+2018,Import,HS Section,V,Mineral products,26170.8831418983
+2019,Import,HS Section,V,Mineral products,20453.38300067477
+2020,Import,HS Section,V,Mineral products,27979.10919554157
+2021,Import,HS Section,V,Mineral products,45305.60813854566
+2022,Import,HS Section,V,Mineral products,51213.0
+2023,Import,HS Section,V,Mineral products,54482.1
+2018,Import,HS Section,VI,Products of The Chemical or Allied Industries,17075.48017721696
+2019,Import,HS Section,VI,Products of The Chemical or Allied Industries,14600.371824779322
+2020,Import,HS Section,VI,Products of The Chemical or Allied Industries,21163.67018217128
+2021,Import,HS Section,VI,Products of The Chemical or Allied Industries,28701.35489746593
+2022,Import,HS Section,VI,Products of The Chemical or Allied Industries,31775.1
+2023,Import,HS Section,VI,Products of The Chemical or Allied Industries,35397.1
+2018,Import,HS Section,VII,Plastics and Articles Thereof; Rubber and Articles thereof,4882.674638745143
+2019,Import,HS Section,VII,Plastics and Articles Thereof; Rubber and Articles thereof,5785.807388352589
+2020,Import,HS Section,VII,Plastics and Articles Thereof; Rubber and Articles thereof,7151.722638869292
+2021,Import,HS Section,VII,Plastics and Articles Thereof; Rubber and Articles thereof,11380.425255714012
+2022,Import,HS Section,VII,Plastics and Articles Thereof; Rubber and Articles thereof,12348.4
+2023,Import,HS Section,VII,Plastics and Articles Thereof; Rubber and Articles thereof,12634.6
+2018,Import,HS Section,VIII,"Raw Hides and Skins, Leather, Fur skins And Articles thereof; Saddlery and Harness; Travel Goods, Handbags and Similar Containers; Articles of Animal Gut (Other Than Silk-Worm Gut)",45.54567913359728
+2019,Import,HS Section,VIII,"Raw Hides and Skins, Leather, Fur skins And Articles thereof; Saddlery and Harness; Travel Goods, Handbags and Similar Containers; Articles of Animal Gut (Other Than Silk-Worm Gut)",55.4381392786813
+2020,Import,HS Section,VIII,"Raw Hides and Skins, Leather, Fur skins And Articles thereof; Saddlery and Harness; Travel Goods, Handbags and Similar Containers; Articles of Animal Gut (Other Than Silk-Worm Gut)",45.46741549161347
+2021,Import,HS Section,VIII,"Raw Hides and Skins, Leather, Fur skins And Articles thereof; Saddlery and Harness; Travel Goods, Handbags and Similar Containers; Articles of Animal Gut (Other Than Silk-Worm Gut)",84.29722418957292
+2022,Import,HS Section,VIII,"Raw Hides and Skins, Leather, Fur skins And Articles thereof; Saddlery and Harness; Travel Goods, Handbags and Similar Containers; Articles of Animal Gut (Other Than Silk-Worm Gut)",84.9
+2023,Import,HS Section,VIII,"Raw Hides and Skins, Leather, Fur skins And Articles thereof; Saddlery and Harness; Travel Goods, Handbags and Similar Containers; Articles of Animal Gut (Other Than Silk-Worm Gut)",111.2
+2018,Import,HS Section,IX,"Wood and Articles of Wood; Wood Charcoal; Cork And articles Of Cork; Manufactures of Straw, Of Esparto or of other Plaiting Materials; Basket ware And Wickerwork",251.63740727390945
+2019,Import,HS Section,IX,"Wood and Articles of Wood; Wood Charcoal; Cork And articles Of Cork; Manufactures of Straw, Of Esparto or of other Plaiting Materials; Basket ware And Wickerwork",284.2700271286338
+2020,Import,HS Section,IX,"Wood and Articles of Wood; Wood Charcoal; Cork And articles Of Cork; Manufactures of Straw, Of Esparto or of other Plaiting Materials; Basket ware And Wickerwork",262.0948233478019
+2021,Import,HS Section,IX,"Wood and Articles of Wood; Wood Charcoal; Cork And articles Of Cork; Manufactures of Straw, Of Esparto or of other Plaiting Materials; Basket ware And Wickerwork",366.0879451459389
+2022,Import,HS Section,IX,"Wood and Articles of Wood; Wood Charcoal; Cork And articles Of Cork; Manufactures of Straw, Of Esparto or of other Plaiting Materials; Basket ware And Wickerwork",361.7
+2023,Import,HS Section,IX,"Wood and Articles of Wood; Wood Charcoal; Cork And articles Of Cork; Manufactures of Straw, Of Esparto or of other Plaiting Materials; Basket ware And Wickerwork",559.1
+2018,Import,HS Section,X,Pulp of Wood or Of Other Fibrous Cellulosic Material; Recovered (Waste and Scrap) Paper or Paperboard; Paper and Paperboard and Articles Thereof,1448.3723559621174
+2019,Import,HS Section,X,Pulp of Wood or Of Other Fibrous Cellulosic Material; Recovered (Waste and Scrap) Paper or Paperboard; Paper and Paperboard and Articles Thereof,2960.3567539281435
+2020,Import,HS Section,X,Pulp of Wood or Of Other Fibrous Cellulosic Material; Recovered (Waste and Scrap) Paper or Paperboard; Paper and Paperboard and Articles Thereof,1807.0133437352167
+2021,Import,HS Section,X,Pulp of Wood or Of Other Fibrous Cellulosic Material; Recovered (Waste and Scrap) Paper or Paperboard; Paper and Paperboard and Articles Thereof,2557.915770782058
+2022,Import,HS Section,X,Pulp of Wood or Of Other Fibrous Cellulosic Material; Recovered (Waste and Scrap) Paper or Paperboard; Paper and Paperboard and Articles Thereof,2799.2
+2023,Import,HS Section,X,Pulp of Wood or Of Other Fibrous Cellulosic Material; Recovered (Waste and Scrap) Paper or Paperboard; Paper and Paperboard and Articles Thereof,3154.0
+2018,Import,HS Section,XI,Textiles and textile articles,1488.5829663902607
+2019,Import,HS Section,XI,Textiles and textile articles,2286.623827478414
+2020,Import,HS Section,XI,Textiles and textile articles,3475.6772283407054
+2021,Import,HS Section,XI,Textiles and textile articles,4158.763056726154
+2022,Import,HS Section,XI,Textiles and textile articles,3567.2
+2023,Import,HS Section,XI,Textiles and textile articles,4788.9
+2018,Import,HS Section,XII,"Footwear, Headgear, Umbrellas, Sun Umbrellas, Walking-Sticks, Seat-Sticks, Whips, Riding-Crops and Parts Thereof; Prepared Feathers and Articles Made Therewith; Artificial flowers; Articles of Human Hair",366.9341698528857
+2019,Import,HS Section,XII,"Footwear, Headgear, Umbrellas, Sun Umbrellas, Walking-Sticks, Seat-Sticks, Whips, Riding-Crops and Parts Thereof; Prepared Feathers and Articles Made Therewith; Artificial flowers; Articles of Human Hair",393.9497990828594
+2020,Import,HS Section,XII,"Footwear, Headgear, Umbrellas, Sun Umbrellas, Walking-Sticks, Seat-Sticks, Whips, Riding-Crops and Parts Thereof; Prepared Feathers and Articles Made Therewith; Artificial flowers; Articles of Human Hair",361.01322621606585
+2021,Import,HS Section,XII,"Footwear, Headgear, Umbrellas, Sun Umbrellas, Walking-Sticks, Seat-Sticks, Whips, Riding-Crops and Parts Thereof; Prepared Feathers and Articles Made Therewith; Artificial flowers; Articles of Human Hair",540.3822058368352
+2022,Import,HS Section,XII,"Footwear, Headgear, Umbrellas, Sun Umbrellas, Walking-Sticks, Seat-Sticks, Whips, Riding-Crops and Parts Thereof; Prepared Feathers and Articles Made Therewith; Artificial flowers; Articles of Human Hair",573.3
+2023,Import,HS Section,XII,"Footwear, Headgear, Umbrellas, Sun Umbrellas, Walking-Sticks, Seat-Sticks, Whips, Riding-Crops and Parts Thereof; Prepared Feathers and Articles Made Therewith; Artificial flowers; Articles of Human Hair",703.5
+2018,Import,HS Section,XIII,"Articles of Stone, Plaster, Cement, Asbestos, Mica Or similar Materials; Ceramic Products; Glass and Glassware",1238.625117782883
+2019,Import,HS Section,XIII,"Articles of Stone, Plaster, Cement, Asbestos, Mica Or similar Materials; Ceramic Products; Glass and Glassware",1447.274445377804
+2020,Import,HS Section,XIII,"Articles of Stone, Plaster, Cement, Asbestos, Mica Or similar Materials; Ceramic Products; Glass and Glassware",1115.363408719323
+2021,Import,HS Section,XIII,"Articles of Stone, Plaster, Cement, Asbestos, Mica Or similar Materials; Ceramic Products; Glass and Glassware",1523.4498345529578
+2022,Import,HS Section,XIII,"Articles of Stone, Plaster, Cement, Asbestos, Mica Or similar Materials; Ceramic Products; Glass and Glassware",1573.9
+2023,Import,HS Section,XIII,"Articles of Stone, Plaster, Cement, Asbestos, Mica Or similar Materials; Ceramic Products; Glass and Glassware",1701.6
+2018,Import,HS Section,XIV,"Natural or Cultured Pearls, Precious or Semi-Precious stones, Precious Metals, Metals Clad with Precious Metal and Articles Thereof; Imitation Jewellery; Coin",89.80698987514086
+2019,Import,HS Section,XIV,"Natural or Cultured Pearls, Precious or Semi-Precious stones, Precious Metals, Metals Clad with Precious Metal and Articles Thereof; Imitation Jewellery; Coin",154.34935180467383
+2020,Import,HS Section,XIV,"Natural or Cultured Pearls, Precious or Semi-Precious stones, Precious Metals, Metals Clad with Precious Metal and Articles Thereof; Imitation Jewellery; Coin",31.93428754014822
+2021,Import,HS Section,XIV,"Natural or Cultured Pearls, Precious or Semi-Precious stones, Precious Metals, Metals Clad with Precious Metal and Articles Thereof; Imitation Jewellery; Coin",103.89657880541668
+2022,Import,HS Section,XIV,"Natural or Cultured Pearls, Precious or Semi-Precious stones, Precious Metals, Metals Clad with Precious Metal and Articles Thereof; Imitation Jewellery; Coin",73.7
+2023,Import,HS Section,XIV,"Natural or Cultured Pearls, Precious or Semi-Precious stones, Precious Metals, Metals Clad with Precious Metal and Articles Thereof; Imitation Jewellery; Coin",79.2
+2018,Import,HS Section,XV,Base metals and articles of base metal,7892.641364307344
+2019,Import,HS Section,XV,Base metals and articles of base metal,8949.869391464808
+2020,Import,HS Section,XV,Base metals and articles of base metal,9201.84548256716
+2021,Import,HS Section,XV,Base metals and articles of base metal,12079.50223591485
+2022,Import,HS Section,XV,Base metals and articles of base metal,10182.0
+2023,Import,HS Section,XV,Base metals and articles of base metal,12149.3
+2018,Import,HS Section,XVI,"Machinery and Mechanical Appliances; Electrical equipment; Parts Thereof; Sound Recorders And reproducers, Television Image and Sound Recorders And reproducers, And Parts and Accessories of Such Articles",22813.54416506988
+2019,Import,HS Section,XVI,"Machinery and Mechanical Appliances; Electrical equipment; Parts Thereof; Sound Recorders And reproducers, Television Image and Sound Recorders And reproducers, And Parts and Accessories of Such Articles",33506.97091424873
+2020,Import,HS Section,XVI,"Machinery and Mechanical Appliances; Electrical equipment; Parts Thereof; Sound Recorders And reproducers, Television Image and Sound Recorders And reproducers, And Parts and Accessories of Such Articles",21303.48005079217
+2021,Import,HS Section,XVI,"Machinery and Mechanical Appliances; Electrical equipment; Parts Thereof; Sound Recorders And reproducers, Television Image and Sound Recorders And reproducers, And Parts and Accessories of Such Articles",27831.48354132704
+2022,Import,HS Section,XVI,"Machinery and Mechanical Appliances; Electrical equipment; Parts Thereof; Sound Recorders And reproducers, Television Image and Sound Recorders And reproducers, And Parts and Accessories of Such Articles",29338.7
+2023,Import,HS Section,XVI,"Machinery and Mechanical Appliances; Electrical equipment; Parts Thereof; Sound Recorders And reproducers, Television Image and Sound Recorders And reproducers, And Parts and Accessories of Such Articles",35931.7
+2018,Import,HS Section,XVII,"Vehicles, Aircraft, Vessels and Associated Transport equipment",8077.49161519446
+2019,Import,HS Section,XVII,"Vehicles, Aircraft, Vessels and Associated Transport equipment",7817.276182712037
+2020,Import,HS Section,XVII,"Vehicles, Aircraft, Vessels and Associated Transport equipment",8454.60262625424
+2021,Import,HS Section,XVII,"Vehicles, Aircraft, Vessels and Associated Transport equipment",14952.207641037092
+2022,Import,HS Section,XVII,"Vehicles, Aircraft, Vessels and Associated Transport equipment",18013.5
+2023,Import,HS Section,XVII,"Vehicles, Aircraft, Vessels and Associated Transport equipment",31694.8
+2018,Import,HS Section,XVIII,"Optical, Photographic, Cinematographic, Measuring, Checking, Precision, Medical or Surgical Instruments And apparatus; Clocks and Watches; Musical Instruments; Parts and Accessories Thereof",1078.8694493251244
+2019,Import,HS Section,XVIII,"Optical, Photographic, Cinematographic, Measuring, Checking, Precision, Medical or Surgical Instruments And apparatus; Clocks and Watches; Musical Instruments; Parts and Accessories Thereof",1264.7074795158155
+2020,Import,HS Section,XVIII,"Optical, Photographic, Cinematographic, Measuring, Checking, Precision, Medical or Surgical Instruments And apparatus; Clocks and Watches; Musical Instruments; Parts and Accessories Thereof",1859.8801673154005
+2021,Import,HS Section,XVIII,"Optical, Photographic, Cinematographic, Measuring, Checking, Precision, Medical or Surgical Instruments And apparatus; Clocks and Watches; Musical Instruments; Parts and Accessories Thereof",2193.627766366146
+2022,Import,HS Section,XVIII,"Optical, Photographic, Cinematographic, Measuring, Checking, Precision, Medical or Surgical Instruments And apparatus; Clocks and Watches; Musical Instruments; Parts and Accessories Thereof",1931.9
+2023,Import,HS Section,XVIII,"Optical, Photographic, Cinematographic, Measuring, Checking, Precision, Medical or Surgical Instruments And apparatus; Clocks and Watches; Musical Instruments; Parts and Accessories Thereof",3126.2
+2018,Import,HS Section,XIX,Arms and ammunition; parts and accessories thereof,871.1969600868996
+2019,Import,HS Section,XIX,Arms and ammunition; parts and accessories thereof,155.74527617500033
+2020,Import,HS Section,XIX,Arms and ammunition; parts and accessories thereof,2561.850329402196
+2021,Import,HS Section,XIX,Arms and ammunition; parts and accessories thereof,237.192189534599
+2022,Import,HS Section,XIX,Arms and ammunition; parts and accessories thereof,423.7
+2023,Import,HS Section,XIX,Arms and ammunition; parts and accessories thereof,24.0
+2018,Import,HS Section,XX,Miscellaneous manufactured articles,1266.6836272708256
+2019,Import,HS Section,XX,Miscellaneous manufactured articles,1382.4636710412162
+2020,Import,HS Section,XX,Miscellaneous manufactured articles,1869.4215093243472
+2021,Import,HS Section,XX,Miscellaneous manufactured articles,1785.941191015151
+2022,Import,HS Section,XX,Miscellaneous manufactured articles,1401.1
+2023,Import,HS Section,XX,Miscellaneous manufactured articles,1639.8
+2018,Import,HS Section,XXI,"Works of art, collectors' pieces and antiques",3.5567124703026067
+2019,Import,HS Section,XXI,"Works of art, collectors' pieces and antiques",4.287481994574273
+2020,Import,HS Section,XXI,"Works of art, collectors' pieces and antiques",4.673310371729007
+2021,Import,HS Section,XXI,"Works of art, collectors' pieces and antiques",7.799743163448028
+2022,Import,HS Section,XXI,"Works of art, collectors' pieces and antiques",12.9
+2023,Import,HS Section,XXI,"Works of art, collectors' pieces and antiques",7.3
+2018,Import,HS Section,XXII,Additional Zambian special transactions tariff,126.16449512712305
+2019,Import,HS Section,XXII,Additional Zambian special transactions tariff,130.0203842075547
+2020,Import,HS Section,XXII,Additional Zambian special transactions tariff,182.5511863956644
+2021,Import,HS Section,XXII,Additional Zambian special transactions tariff,203.89328602910933
+2022,Import,HS Section,XXII,Additional Zambian special transactions tariff,154.1
+2023,Import,HS Section,XXII,Additional Zambian special transactions tariff,258.7
+2018,Export,HS Section,I,Live Animals; Animal Products,236.59623116274707
+2019,Export,HS Section,I,Live Animals; Animal Products,307.38093830348987
+2020,Export,HS Section,I,Live Animals; Animal Products,748.3
+2021,Export,HS Section,I,Live Animals; Animal Products,1534.5
+2022,Export,HS Section,I,Live Animals; Animal Products,1770.4
+2023,Export,HS Section,I,Live Animals; Animal Products,1902.7
+2018,Export,HS Section,II,Vegetable Products,941.0872481610746
+2019,Export,HS Section,II,Vegetable Products,1139.5586005397672
+2020,Export,HS Section,II,Vegetable Products,2364.0
+2021,Export,HS Section,II,Vegetable Products,3527.8
+2022,Export,HS Section,II,Vegetable Products,5645.8
+2023,Export,HS Section,II,Vegetable Products,4331.5
+2018,Export,HS Section,III,Animal or Vegetable Fats and Oils and Their Cleavage products; Prepared Edible Fats; Animal or Vegetable Waxes,168.326173754992
+2019,Export,HS Section,III,Animal or Vegetable Fats and Oils and Their Cleavage products; Prepared Edible Fats; Animal or Vegetable Waxes,159.6381653563165
+2020,Export,HS Section,III,Animal or Vegetable Fats and Oils and Their Cleavage products; Prepared Edible Fats; Animal or Vegetable Waxes,355.2
+2021,Export,HS Section,III,Animal or Vegetable Fats and Oils and Their Cleavage products; Prepared Edible Fats; Animal or Vegetable Waxes,276.3
+2022,Export,HS Section,III,Animal or Vegetable Fats and Oils and Their Cleavage products; Prepared Edible Fats; Animal or Vegetable Waxes,585.4
+2023,Export,HS Section,III,Animal or Vegetable Fats and Oils and Their Cleavage products; Prepared Edible Fats; Animal or Vegetable Waxes,528.6
+2018,Export,HS Section,IV,"Prepared Foodstuffs; Beverages, Spirits and Vinegar; Tobacco and Manufactured Tobacco Substitutes",3984.652369696557
+2019,Export,HS Section,IV,"Prepared Foodstuffs; Beverages, Spirits and Vinegar; Tobacco and Manufactured Tobacco Substitutes",5061.239566888552
+2020,Export,HS Section,IV,"Prepared Foodstuffs; Beverages, Spirits and Vinegar; Tobacco and Manufactured Tobacco Substitutes",8138.6
+2021,Export,HS Section,IV,"Prepared Foodstuffs; Beverages, Spirits and Vinegar; Tobacco and Manufactured Tobacco Substitutes",12401.5
+2022,Export,HS Section,IV,"Prepared Foodstuffs; Beverages, Spirits and Vinegar; Tobacco and Manufactured Tobacco Substitutes",11793.4
+2023,Export,HS Section,IV,"Prepared Foodstuffs; Beverages, Spirits and Vinegar; Tobacco and Manufactured Tobacco Substitutes",15242.6
+2018,Export,HS Section,V,Mineral Products,1543.6229817686112
+2019,Export,HS Section,V,Mineral Products,2784.121591424
+2020,Export,HS Section,V,Mineral Products,17532.8
+2021,Export,HS Section,V,Mineral Products,20750.1
+2022,Export,HS Section,V,Mineral Products,31175.0
+2023,Export,HS Section,V,Mineral Products,52309.9
+2018,Export,HS Section,VI,Products of The Chemical or Allied Industries,3167.6107163276106
+2019,Export,HS Section,VI,Products of The Chemical or Allied Industries,4090.615530814768
+2020,Export,HS Section,VI,Products of The Chemical or Allied Industries,16687.1
+2021,Export,HS Section,VI,Products of The Chemical or Allied Industries,22673.2
+2022,Export,HS Section,VI,Products of The Chemical or Allied Industries,49314.0
+2023,Export,HS Section,VI,Products of The Chemical or Allied Industries,22151.1
+2018,Export,HS Section,VII,Plastics and Articles Thereof; Rubber and Articles thereof,157.9307330955388
+2019,Export,HS Section,VII,Plastics and Articles Thereof; Rubber and Articles thereof,214.51690848757372
+2020,Export,HS Section,VII,Plastics and Articles Thereof; Rubber and Articles thereof,453.9
+2021,Export,HS Section,VII,Plastics and Articles Thereof; Rubber and Articles thereof,677.1
+2022,Export,HS Section,VII,Plastics and Articles Thereof; Rubber and Articles thereof,956.0
+2023,Export,HS Section,VII,Plastics and Articles Thereof; Rubber and Articles thereof,959.8
+2018,Export,HS Section,VIII,"Raw Hides and Skins, Leather, Fur skins And Articles thereof; Saddlery and Harness; Travel Goods, Handbags and Similar Containers; Articles of Animal Gut (Other Than silk-Worm Gut)",64.07189867989896
+2019,Export,HS Section,VIII,"Raw Hides and Skins, Leather, Fur skins And Articles thereof; Saddlery and Harness; Travel Goods, Handbags and Similar Containers; Articles of Animal Gut (Other Than silk-Worm Gut)",62.7756843104363
+2020,Export,HS Section,VIII,"Raw Hides and Skins, Leather, Fur skins And Articles thereof; Saddlery and Harness; Travel Goods, Handbags and Similar Containers; Articles of Animal Gut (Other Than silk-Worm Gut)",98.5
+2021,Export,HS Section,VIII,"Raw Hides and Skins, Leather, Fur skins And Articles thereof; Saddlery and Harness; Travel Goods, Handbags and Similar Containers; Articles of Animal Gut (Other Than silk-Worm Gut)",91.9
+2022,Export,HS Section,VIII,"Raw Hides and Skins, Leather, Fur skins And Articles thereof; Saddlery and Harness; Travel Goods, Handbags and Similar Containers; Articles of Animal Gut (Other Than silk-Worm Gut)",97.6
+2023,Export,HS Section,VIII,"Raw Hides and Skins, Leather, Fur skins And Articles thereof; Saddlery and Harness; Travel Goods, Handbags and Similar Containers; Articles of Animal Gut (Other Than silk-Worm Gut)",108.5
+2018,Export,HS Section,IX,"Wood and Articles of Wood; Wood Charcoal; Cork And articles Of Cork; Manufactures of Straw, of Esparto or of other Plaiting Materials; Basket ware And Wickerwork",124.6453317532512
+2019,Export,HS Section,IX,"Wood and Articles of Wood; Wood Charcoal; Cork And articles Of Cork; Manufactures of Straw, of Esparto or of other Plaiting Materials; Basket ware And Wickerwork",297.0849263863323
+2020,Export,HS Section,IX,"Wood and Articles of Wood; Wood Charcoal; Cork And articles Of Cork; Manufactures of Straw, of Esparto or of other Plaiting Materials; Basket ware And Wickerwork",480.9
+2021,Export,HS Section,IX,"Wood and Articles of Wood; Wood Charcoal; Cork And articles Of Cork; Manufactures of Straw, of Esparto or of other Plaiting Materials; Basket ware And Wickerwork",639.8
+2022,Export,HS Section,IX,"Wood and Articles of Wood; Wood Charcoal; Cork And articles Of Cork; Manufactures of Straw, of Esparto or of other Plaiting Materials; Basket ware And Wickerwork",311.9
+2023,Export,HS Section,IX,"Wood and Articles of Wood; Wood Charcoal; Cork And articles Of Cork; Manufactures of Straw, of Esparto or of other Plaiting Materials; Basket ware And Wickerwork",261.0
+2018,Export,HS Section,X,Pulp of Wood or of Other Fibrous Cellulosic Material; Recovered (Waste and Scrap) Paper or Paperboard; Paper and Paperboard and Articles Thereof,2073.890411560911
+2019,Export,HS Section,X,Pulp of Wood or of Other Fibrous Cellulosic Material; Recovered (Waste and Scrap) Paper or Paperboard; Paper and Paperboard and Articles Thereof,5281.754152221073
+2020,Export,HS Section,X,Pulp of Wood or of Other Fibrous Cellulosic Material; Recovered (Waste and Scrap) Paper or Paperboard; Paper and Paperboard and Articles Thereof,16812.2
+2021,Export,HS Section,X,Pulp of Wood or of Other Fibrous Cellulosic Material; Recovered (Waste and Scrap) Paper or Paperboard; Paper and Paperboard and Articles Thereof,26102.4
+2022,Export,HS Section,X,Pulp of Wood or of Other Fibrous Cellulosic Material; Recovered (Waste and Scrap) Paper or Paperboard; Paper and Paperboard and Articles Thereof,33715.6
+2023,Export,HS Section,X,Pulp of Wood or of Other Fibrous Cellulosic Material; Recovered (Waste and Scrap) Paper or Paperboard; Paper and Paperboard and Articles Thereof,39650.6
+2018,Export,HS Section,XI,Textiles and Textile Articles,517.073216647609
+2019,Export,HS Section,XI,Textiles and Textile Articles,758.1063532011925
+2020,Export,HS Section,XI,Textiles and Textile Articles,516.5
+2021,Export,HS Section,XI,Textiles and Textile Articles,786.5
+2022,Export,HS Section,XI,Textiles and Textile Articles,594.1
+2023,Export,HS Section,XI,Textiles and Textile Articles,853.7
+2018,Export,HS Section,XII,"Footwear, Headgear, Umbrellas, Sun Umbrellas, Walking-Sticks, Seat-Sticks, Whips, Riding-Crops and Parts Thereof; Prepared Feathers and Articles Made Therewith; Artificial flowers; Articles of Human Hair",17.59228419292078
+2019,Export,HS Section,XII,"Footwear, Headgear, Umbrellas, Sun Umbrellas, Walking-Sticks, Seat-Sticks, Whips, Riding-Crops and Parts Thereof; Prepared Feathers and Articles Made Therewith; Artificial flowers; Articles of Human Hair",15.294075954612667
+2020,Export,HS Section,XII,"Footwear, Headgear, Umbrellas, Sun Umbrellas, Walking-Sticks, Seat-Sticks, Whips, Riding-Crops and Parts Thereof; Prepared Feathers and Articles Made Therewith; Artificial flowers; Articles of Human Hair",26.7
+2021,Export,HS Section,XII,"Footwear, Headgear, Umbrellas, Sun Umbrellas, Walking-Sticks, Seat-Sticks, Whips, Riding-Crops and Parts Thereof; Prepared Feathers and Articles Made Therewith; Artificial flowers; Articles of Human Hair",83.4
+2022,Export,HS Section,XII,"Footwear, Headgear, Umbrellas, Sun Umbrellas, Walking-Sticks, Seat-Sticks, Whips, Riding-Crops and Parts Thereof; Prepared Feathers and Articles Made Therewith; Artificial flowers; Articles of Human Hair",63.5
+2023,Export,HS Section,XII,"Footwear, Headgear, Umbrellas, Sun Umbrellas, Walking-Sticks, Seat-Sticks, Whips, Riding-Crops and Parts Thereof; Prepared Feathers and Articles Made Therewith; Artificial flowers; Articles of Human Hair",72.2
+2018,Export,HS Section,XIII,"Articles of Stone, Plaster, Cement, Asbestos, Mica Or similar Materials; Ceramic Products; Glass and Glassware",1221.8641021264978
+2019,Export,HS Section,XIII,"Articles of Stone, Plaster, Cement, Asbestos, Mica Or similar Materials; Ceramic Products; Glass and Glassware",136.04730309952834
+2020,Export,HS Section,XIII,"Articles of Stone, Plaster, Cement, Asbestos, Mica Or similar Materials; Ceramic Products; Glass and Glassware",410.2
+2021,Export,HS Section,XIII,"Articles of Stone, Plaster, Cement, Asbestos, Mica Or similar Materials; Ceramic Products; Glass and Glassware",1692.1
+2022,Export,HS Section,XIII,"Articles of Stone, Plaster, Cement, Asbestos, Mica Or similar Materials; Ceramic Products; Glass and Glassware",1920.7
+2023,Export,HS Section,XIII,"Articles of Stone, Plaster, Cement, Asbestos, Mica Or similar Materials; Ceramic Products; Glass and Glassware",851.2
+2018,Export,HS Section,XIV,"Natural or Cultured Pearls, Precious or Semi-Precious stones, Precious Metals, Metals Clad with Precious Metal and Articles Thereof; Imitation Jewellery; Coin",1034.646214096153
+2019,Export,HS Section,XIV,"Natural or Cultured Pearls, Precious or Semi-Precious stones, Precious Metals, Metals Clad with Precious Metal and Articles Thereof; Imitation Jewellery; Coin",3004.0364090720245
+2020,Export,HS Section,XIV,"Natural or Cultured Pearls, Precious or Semi-Precious stones, Precious Metals, Metals Clad with Precious Metal and Articles Thereof; Imitation Jewellery; Coin",2848.1
+2021,Export,HS Section,XIV,"Natural or Cultured Pearls, Precious or Semi-Precious stones, Precious Metals, Metals Clad with Precious Metal and Articles Thereof; Imitation Jewellery; Coin",3687.9
+2022,Export,HS Section,XIV,"Natural or Cultured Pearls, Precious or Semi-Precious stones, Precious Metals, Metals Clad with Precious Metal and Articles Thereof; Imitation Jewellery; Coin",2249.0
+2023,Export,HS Section,XIV,"Natural or Cultured Pearls, Precious or Semi-Precious stones, Precious Metals, Metals Clad with Precious Metal and Articles Thereof; Imitation Jewellery; Coin",3354.5
+2018,Export,HS Section,XV,Base Metals and Articles of Base Metal,77359.57083436445
+2019,Export,HS Section,XV,Base Metals and Articles of Base Metal,69829.25216393522
+2020,Export,HS Section,XV,Base Metals and Articles of Base Metal,160623.4
+2021,Export,HS Section,XV,Base Metals and Articles of Base Metal,268866.2
+2022,Export,HS Section,XV,Base Metals and Articles of Base Metal,225276.6
+2023,Export,HS Section,XV,Base Metals and Articles of Base Metal,269797.7
+2018,Export,HS Section,XVI,"Machinery and Mechanical Appliances; Electrical equipment; Parts Thereof; Sound Recorders And reproducers, Television Image and Sound Recorders And reproducers, And Parts and Accessories of Such Articles",817.8413026504421
+2019,Export,HS Section,XVI,"Machinery and Mechanical Appliances; Electrical equipment; Parts Thereof; Sound Recorders And reproducers, Television Image and Sound Recorders And reproducers, And Parts and Accessories of Such Articles",1954.542922487199
+2020,Export,HS Section,XVI,"Machinery and Mechanical Appliances; Electrical equipment; Parts Thereof; Sound Recorders And reproducers, Television Image and Sound Recorders And reproducers, And Parts and Accessories of Such Articles",2076.2
+2021,Export,HS Section,XVI,"Machinery and Mechanical Appliances; Electrical equipment; Parts Thereof; Sound Recorders And reproducers, Television Image and Sound Recorders And reproducers, And Parts and Accessories of Such Articles",2818.9
+2022,Export,HS Section,XVI,"Machinery and Mechanical Appliances; Electrical equipment; Parts Thereof; Sound Recorders And reproducers, Television Image and Sound Recorders And reproducers, And Parts and Accessories of Such Articles",2650.3
+2023,Export,HS Section,XVI,"Machinery and Mechanical Appliances; Electrical equipment; Parts Thereof; Sound Recorders And reproducers, Television Image and Sound Recorders And reproducers, And Parts and Accessories of Such Articles",3840.2
+2018,Export,HS Section,XVII,"Vehicles, Aircraft, Vessels and Associated Transport equipment",123.34590167081956
+2019,Export,HS Section,XVII,"Vehicles, Aircraft, Vessels and Associated Transport equipment",299.9838035280563
+2020,Export,HS Section,XVII,"Vehicles, Aircraft, Vessels and Associated Transport equipment",675.6
+2021,Export,HS Section,XVII,"Vehicles, Aircraft, Vessels and Associated Transport equipment",646.0
+2022,Export,HS Section,XVII,"Vehicles, Aircraft, Vessels and Associated Transport equipment",616.8
+2023,Export,HS Section,XVII,"Vehicles, Aircraft, Vessels and Associated Transport equipment",3782.8
+2018,Export,HS Section,XVIII,"Optical, Photographic, Cinematographic, Measuring, Checking, Precision, Medical or Surgical Instruments and apparatus; Clocks and Watches; Musical Instruments; Parts and Accessories Thereof",26.388426289381165
+2019,Export,HS Section,XVIII,"Optical, Photographic, Cinematographic, Measuring, Checking, Precision, Medical or Surgical Instruments and apparatus; Clocks and Watches; Musical Instruments; Parts and Accessories Thereof",13.29485033963062
+2020,Export,HS Section,XVIII,"Optical, Photographic, Cinematographic, Measuring, Checking, Precision, Medical or Surgical Instruments and apparatus; Clocks and Watches; Musical Instruments; Parts and Accessories Thereof",49.0
+2021,Export,HS Section,XVIII,"Optical, Photographic, Cinematographic, Measuring, Checking, Precision, Medical or Surgical Instruments and apparatus; Clocks and Watches; Musical Instruments; Parts and Accessories Thereof",58.8
+2022,Export,HS Section,XVIII,"Optical, Photographic, Cinematographic, Measuring, Checking, Precision, Medical or Surgical Instruments and apparatus; Clocks and Watches; Musical Instruments; Parts and Accessories Thereof",37.7
+2023,Export,HS Section,XVIII,"Optical, Photographic, Cinematographic, Measuring, Checking, Precision, Medical or Surgical Instruments and apparatus; Clocks and Watches; Musical Instruments; Parts and Accessories Thereof",76.4
+2018,Export,HS Section,XIX,Arms and Ammunition; Parts and Accessories Thereof,0.0
+2019,Export,HS Section,XIX,Arms and Ammunition; Parts and Accessories Thereof,0.999612807491024
+2020,Export,HS Section,XIX,Arms and Ammunition; Parts and Accessories Thereof,0.2
+2021,Export,HS Section,XIX,Arms and Ammunition; Parts and Accessories Thereof,15.4
+2022,Export,HS Section,XIX,Arms and Ammunition; Parts and Accessories Thereof,1.5
+2023,Export,HS Section,XIX,Arms and Ammunition; Parts and Accessories Thereof,5.1
+2018,Export,HS Section,XX,Miscellaneous Manufactured Articles,43.28101736099259
+2019,Export,HS Section,XX,Miscellaneous Manufactured Articles,26.489739398512132
+2020,Export,HS Section,XX,Miscellaneous Manufactured Articles,65.4
+2021,Export,HS Section,XX,Miscellaneous Manufactured Articles,30.7
+2022,Export,HS Section,XX,Miscellaneous Manufactured Articles,82.7
+2023,Export,HS Section,XX,Miscellaneous Manufactured Articles,147.3
+2018,Export,HS Section,XXI,"Works of Art, Collectors' Pieces and Antiques",44.380535123050144
+2019,Export,HS Section,XXI,"Works of Art, Collectors' Pieces and Antiques",49.08098884780928
+2020,Export,HS Section,XXI,"Works of Art, Collectors' Pieces and Antiques",14.7
+2021,Export,HS Section,XXI,"Works of Art, Collectors' Pieces and Antiques",24.0
+2022,Export,HS Section,XXI,"Works of Art, Collectors' Pieces and Antiques",21.3
+2023,Export,HS Section,XXI,"Works of Art, Collectors' Pieces and Antiques",19.8
+2018,Export,HS Section,XXII,Additional Zambian Special Transactions Tariff,40.8820695165034
+2019,Export,HS Section,XXII,Additional Zambian Special Transactions Tariff,36.88571259641878
+2020,Export,HS Section,XXII,Additional Zambian Special Transactions Tariff,63.1
+2021,Export,HS Section,XXII,Additional Zambian Special Transactions Tariff,95.1
+2022,Export,HS Section,XXII,Additional Zambian Special Transactions Tariff,42.1
+2023,Export,HS Section,XXII,Additional Zambian Special Transactions Tariff,71.8
+2018,Import,Economic Sector,A,"Agriculture, forestry and fishing",6915.413412083387
+2019,Import,Economic Sector,A,"Agriculture, forestry and fishing",3857.023267210872
+2020,Import,Economic Sector,A,"Agriculture, forestry and fishing",6225.010238935782
+2021,Import,Economic Sector,A,"Agriculture, forestry and fishing",7463.183198451468
+2022,Import,Economic Sector,A,"Agriculture, forestry and fishing",10318.1
+2023,Import,Economic Sector,A,"Agriculture, forestry and fishing",10964.50589365
+2018,Import,Economic Sector,B,Mining and quarrying,25669.15770751405
+2019,Import,Economic Sector,B,Mining and quarrying,16782.83097234978
+2020,Import,Economic Sector,B,Mining and quarrying,18341.398010729816
+2021,Import,Economic Sector,B,Mining and quarrying,29649.127795922355
+2022,Import,Economic Sector,B,Mining and quarrying,29080.0
+2023,Import,Economic Sector,B,Mining and quarrying,32379.11268571002
+2018,Import,Economic Sector,C,Manufacturing,12699.658686764218
+2019,Import,Economic Sector,C,Manufacturing,21663.45199173897
+2020,Import,Economic Sector,C,Manufacturing,18687.03189328496
+2021,Import,Economic Sector,C,Manufacturing,29838.13243541148
+2022,Import,Economic Sector,C,Manufacturing,31869.3
+2023,Import,Economic Sector,C,Manufacturing,37154.75994315007
+2018,Import,Economic Sector,D,"Electricity, gas, steam and air conditioning supply",1525.7050057819783
+2019,Import,Economic Sector,D,"Electricity, gas, steam and air conditioning supply",810.027544486972
+2020,Import,Economic Sector,D,"Electricity, gas, steam and air conditioning supply",843.882725983872
+2021,Import,Economic Sector,D,"Electricity, gas, steam and air conditioning supply",2697.3662121376315
+2022,Import,Economic Sector,D,"Electricity, gas, steam and air conditioning supply",2404.3
+2023,Import,Economic Sector,D,"Electricity, gas, steam and air conditioning supply",3025.1937112000005
+2018,Import,Economic Sector,E,"Water supply; sewerage, waste management and remediation activities",52.12463459792608
+2019,Import,Economic Sector,E,"Water supply; sewerage, waste management and remediation activities",69.67107771059342
+2020,Import,Economic Sector,E,"Water supply; sewerage, waste management and remediation activities",47.60466669451566
+2021,Import,Economic Sector,E,"Water supply; sewerage, waste management and remediation activities",36.60089844075087
+2022,Import,Economic Sector,E,"Water supply; sewerage, waste management and remediation activities",71.0
+2023,Import,Economic Sector,E,"Water supply; sewerage, waste management and remediation activities",51.909817600000025
+2018,Import,Economic Sector,F,Construction,5383.2457991663
+2019,Import,Economic Sector,F,Construction,10017.546541228245
+2020,Import,Economic Sector,F,Construction,5272.316846221588
+2021,Import,Economic Sector,F,Construction,2471.660671753001
+2022,Import,Economic Sector,F,Construction,3311.1
+2023,Import,Economic Sector,F,Construction,4359.77628874
+2018,Import,Economic Sector,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,25303.331765915183
+2019,Import,Economic Sector,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,29118.96616948173
+2020,Import,Economic Sector,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,37912.41656139466
+2021,Import,Economic Sector,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,53062.50252307022
+2022,Import,Economic Sector,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,63666.5
+2023,Import,Economic Sector,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,73833.85173742005
+2018,Import,Economic Sector,H,Transportation and storage,2174.9321619122447
+2019,Import,Economic Sector,H,Transportation and storage,8576.023588887696
+2020,Import,Economic Sector,H,Transportation and storage,6505.937778315813
+2021,Import,Economic Sector,H,Transportation and storage,3858.394711856533
+2022,Import,Economic Sector,H,Transportation and storage,5411.0
+2023,Import,Economic Sector,H,Transportation and storage,7935.282849599991
+2018,Import,Economic Sector,I,Accommodation and food service activities,117.5982609831259
+2019,Import,Economic Sector,I,Accommodation and food service activities,164.6586807520711
+2020,Import,Economic Sector,I,Accommodation and food service activities,255.42503936511133
+2021,Import,Economic Sector,I,Accommodation and food service activities,203.9050052477897
+2022,Import,Economic Sector,I,Accommodation and food service activities,279.0
+2023,Import,Economic Sector,I,Accommodation and food service activities,253.32331894
+2018,Import,Economic Sector,J,Information and communication,726.6724973723067
+2019,Import,Economic Sector,J,Information and communication,743.5969820187318
+2020,Import,Economic Sector,J,Information and communication,991.6972162664229
+2021,Import,Economic Sector,J,Information and communication,825.3202591025052
+2022,Import,Economic Sector,J,Information and communication,1306.5
+2023,Import,Economic Sector,J,Information and communication,1340.669243739998
+2018,Import,Economic Sector,K,Financial and insurance activities,259.2458960591973
+2019,Import,Economic Sector,K,Financial and insurance activities,223.4942856210461
+2020,Import,Economic Sector,K,Financial and insurance activities,275.7270295730665
+2021,Import,Economic Sector,K,Financial and insurance activities,370.4090924167793
+2022,Import,Economic Sector,K,Financial and insurance activities,313.4
+2023,Import,Economic Sector,K,Financial and insurance activities,425.52676337000025
+2018,Import,Economic Sector,L,Real estate activities,102.44821474836282
+2019,Import,Economic Sector,L,Real estate activities,193.9245840345733
+2020,Import,Economic Sector,L,Real estate activities,179.81762755617473
+2021,Import,Economic Sector,L,Real estate activities,224.00549865377585
+2022,Import,Economic Sector,L,Real estate activities,202.2
+2023,Import,Economic Sector,L,Real estate activities,381.1948743499999
+2018,Import,Economic Sector,M,"Professional, scientific and technical activities",2240.8295658145007
+2019,Import,Economic Sector,M,"Professional, scientific and technical activities",1761.9288969282193
+2020,Import,Economic Sector,M,"Professional, scientific and technical activities",3164.21018812559
+2021,Import,Economic Sector,M,"Professional, scientific and technical activities",2899.2711682902977
+2022,Import,Economic Sector,M,"Professional, scientific and technical activities",2998.0
+2023,Import,Economic Sector,M,"Professional, scientific and technical activities",2863.8669406800045
+2018,Import,Economic Sector,N,Administrative and support service activities,6321.277333170441
+2019,Import,Economic Sector,N,Administrative and support service activities,1477.3711522090807
+2020,Import,Economic Sector,N,Administrative and support service activities,1689.0655794194852
+2021,Import,Economic Sector,N,Administrative and support service activities,2176.553427767603
+2022,Import,Economic Sector,N,Administrative and support service activities,3154.6
+2023,Import,Economic Sector,N,Administrative and support service activities,3519.4090101400025
+2018,Import,Economic Sector,O,Public administration and defence; compulsory social security,5463.02191675215
+2019,Import,Economic Sector,O,Public administration and defence; compulsory social security,6896.120234031543
+2020,Import,Economic Sector,O,Public administration and defence; compulsory social security,7930.077386992079
+2021,Import,Economic Sector,O,Public administration and defence; compulsory social security,8385.305833757926
+2022,Import,Economic Sector,O,Public administration and defence; compulsory social security,7921.7
+2023,Import,Economic Sector,O,Public administration and defence; compulsory social security,8616.497182689996
+2018,Import,Economic Sector,P,Education,249.9227906839585
+2019,Import,Economic Sector,P,Education,198.58282469545597
+2020,Import,Economic Sector,P,Education,223.02186287556705
+2021,Import,Economic Sector,P,Education,339.3083289876167
+2022,Import,Economic Sector,P,Education,208.5
+2023,Import,Economic Sector,P,Education,236.0247458499999
+2018,Import,Economic Sector,Q,Human health and social work activities,127.23919949615691
+2019,Import,Economic Sector,Q,Human health and social work activities,268.55770071002
+2020,Import,Economic Sector,Q,Human health and social work activities,469.0459806665513
+2021,Import,Economic Sector,Q,Human health and social work activities,414.6101774189976
+2022,Import,Economic Sector,Q,Human health and social work activities,368.4
+2023,Import,Economic Sector,Q,Human health and social work activities,677.9972529199999
+2018,Import,Economic Sector,R,"Arts, entertainment and recreation",35.38542267420184
+2019,Import,Economic Sector,R,"Arts, entertainment and recreation",35.64566766588501
+2020,Import,Economic Sector,R,"Arts, entertainment and recreation",18.901852952234155
+2021,Import,Economic Sector,R,"Arts, entertainment and recreation",23.30057195818293
+2022,Import,Economic Sector,R,"Arts, entertainment and recreation",50.0
+2023,Import,Economic Sector,R,"Arts, entertainment and recreation",72.71907354000001
+2018,Import,Economic Sector,S,Other service activities,3158.0960014828825
+2019,Import,Economic Sector,S,Other service activities,3116.7680665358207
+2020,Import,Economic Sector,S,Other service activities,3529.045953044903
+2021,Import,Economic Sector,S,Other service activities,4688.015076513552
+2022,Import,Economic Sector,S,Other service activities,5378.5
+2023,Import,Economic Sector,S,Other service activities,7328.344320190007
+2018,Import,Economic Sector,T,Activities of extraterritorial organizations and bodies,1198.8665957522994
+2019,Import,Economic Sector,T,Activities of extraterritorial organizations and bodies,1478.2825471209924
+2020,Import,Economic Sector,T,Activities of extraterritorial organizations and bodies,3058.9998743385518
+2021,Import,Economic Sector,T,Activities of extraterritorial organizations and bodies,2935.072047093
+2022,Import,Economic Sector,T,Activities of extraterritorial organizations and bodies,4736.5
+2023,Import,Economic Sector,T,Activities of extraterritorial organizations and bodies,2009.77137732
+2018,Import,Economic Sector,U,Activities of households as employers; undifferentiated goods,1.4832213096970832
+2019,Import,Economic Sector,U,Activities of households as employers; undifferentiated goods,1.3164593172059804
+2020,Import,Economic Sector,U,Activities of households as employers; undifferentiated goods,1.000098039800749
+2021,Import,Economic Sector,U,Activities of households as employers; undifferentiated goods,0.9000220928053493
+2022,Import,Economic Sector,U,Activities of households as employers; undifferentiated goods,0.8
+2023,Import,Economic Sector,U,Activities of households as employers; undifferentiated goods,7.36977349
+2018,Import,Economic Sector,U/C,Unclassified,868.7439099654345
+2019,Import,Economic Sector,U/C,Unclassified,1152.6107652644976
+2020,Import,Economic Sector,U/C,Unclassified,1689.165589223465
+2021,Import,Economic Sector,U/C,Unclassified,14463.855043655742
+2022,Import,Economic Sector,U/C,Unclassified,4746.2
+2023,Import,Economic Sector,U/C,Unclassified,15986.695241749856
+2018,Export,Economic Sector,A,"Agriculture, forestry and fishing",741.1327673321488
+2019,Export,Economic Sector,A,"Agriculture, forestry and fishing",927.908779614573
+2020,Export,Economic Sector,A,"Agriculture, forestry and fishing",2084.698195383672
+2021,Export,Economic Sector,A,"Agriculture, forestry and fishing",2799.7
+2022,Export,Economic Sector,A,"Agriculture, forestry and fishing",3046.2
+2023,Export,Economic Sector,A,"Agriculture, forestry and fishing",3342.6967257137003
+2018,Export,Economic Sector,B,Mining and quarrying,52667.84554013816
+2019,Export,Economic Sector,B,Mining and quarrying,47961.61143840069
+2020,Export,Economic Sector,B,Mining and quarrying,120204.19594539146
+2021,Export,Economic Sector,B,Mining and quarrying,178508.1
+2022,Export,Economic Sector,B,Mining and quarrying,149449.9
+2023,Export,Economic Sector,B,Mining and quarrying,164429.9990563491
+2018,Export,Economic Sector,C,Manufacturing,4602.103714580976
+2019,Export,Economic Sector,C,Manufacturing,4744.0530475133255
+2020,Export,Economic Sector,C,Manufacturing,15571.786520302903
+2021,Export,Economic Sector,C,Manufacturing,18502.8
+2022,Export,Economic Sector,C,Manufacturing,18157.4
+2023,Export,Economic Sector,C,Manufacturing,23499.688172591945
+2018,Export,Economic Sector,D,"Electricity, gas, steam and air conditioning supply",31.655775452645823
+2019,Export,Economic Sector,D,"Electricity, gas, steam and air conditioning supply",158.70615503085216
+2020,Export,Economic Sector,D,"Electricity, gas, steam and air conditioning supply",14.899987101845213
+2021,Export,Economic Sector,D,"Electricity, gas, steam and air conditioning supply",9.0
+2022,Export,Economic Sector,D,"Electricity, gas, steam and air conditioning supply",5.6
+2023,Export,Economic Sector,D,"Electricity, gas, steam and air conditioning supply",4.751247305878109
+2018,Export,Economic Sector,E,"Water supply; sewerage, waste management and remediation activities",3.617802908873808
+2019,Export,Economic Sector,E,"Water supply; sewerage, waste management and remediation activities",0.3184312901903133
+2020,Export,Economic Sector,E,"Water supply; sewerage, waste management and remediation activities",2.599997749315272
+2021,Export,Economic Sector,E,"Water supply; sewerage, waste management and remediation activities",14.2
+2022,Export,Economic Sector,E,"Water supply; sewerage, waste management and remediation activities",5.9
+2023,Export,Economic Sector,E,"Water supply; sewerage, waste management and remediation activities",3.204395415138191
+2018,Export,Economic Sector,F,Construction,159.57094973068405
+2019,Export,Economic Sector,F,Construction,200.03853649755484
+2020,Export,Economic Sector,F,Construction,560.4995148043115
+2021,Export,Economic Sector,F,Construction,1064.5
+2022,Export,Economic Sector,F,Construction,2640.9
+2023,Export,Economic Sector,F,Construction,1247.9459303650108
+2018,Export,Economic Sector,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2215.6458671917167
+2019,Export,Economic Sector,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2760.862972208055
+2020,Export,Economic Sector,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,5779.59499690098
+2021,Export,Economic Sector,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,15272.7
+2022,Export,Economic Sector,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,40268.7
+2023,Export,Economic Sector,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,31047.78712163508
+2018,Export,Economic Sector,H,Transportation and storage,28997.142539987184
+2019,Export,Economic Sector,H,Transportation and storage,31842.49215645095
+2020,Export,Economic Sector,H,Transportation and storage,59908.04814067471
+2021,Export,Economic Sector,H,Transportation and storage,102574.4
+2022,Export,Economic Sector,H,Transportation and storage,112246.5
+2023,Export,Economic Sector,H,Transportation and storage,108154.9408290742
+2018,Export,Economic Sector,I,Accommodation and food service activities,3.8762174023647935
+2019,Export,Economic Sector,I,Accommodation and food service activities,2.1653327732941303
+2020,Export,Economic Sector,I,Accommodation and food service activities,6.599994286723383
+2021,Export,Economic Sector,I,Accommodation and food service activities,8.3
+2022,Export,Economic Sector,I,Accommodation and food service activities,17.6
+2023,Export,Economic Sector,I,Accommodation and food service activities,5.457778763503321
+2018,Export,Economic Sector,J,Information and communication,27.133521816553564
+2019,Export,Economic Sector,J,Information and communication,31.652070244917144
+2020,Export,Economic Sector,J,Information and communication,12.899988833141157
+2021,Export,Economic Sector,J,Information and communication,7.4
+2022,Export,Economic Sector,J,Information and communication,16.9
+2023,Export,Economic Sector,J,Information and communication,20.56454361074091
+2018,Export,Economic Sector,K,Financial and insurance activities,378.4480257175495
+2019,Export,Economic Sector,K,Financial and insurance activities,3221.824107887552
+2020,Export,Economic Sector,K,Financial and insurance activities,16669.085570427385
+2021,Export,Economic Sector,K,Financial and insurance activities,18920.2
+2022,Export,Economic Sector,K,Financial and insurance activities,21419.8
+2023,Export,Economic Sector,K,Financial and insurance activities,39002.81186456264
+2018,Export,Economic Sector,L,Real estate activities,12.66231018105833
+2019,Export,Economic Sector,L,Real estate activities,7.514978448491394
+2020,Export,Economic Sector,L,Real estate activities,54.69995264905592
+2021,Export,Economic Sector,L,Real estate activities,7.2
+2022,Export,Economic Sector,L,Real estate activities,19.4
+2023,Export,Economic Sector,L,Real estate activities,45.14199683262189
+2018,Export,Economic Sector,M,"Professional, scientific and technical activities",194.8445280922037
+2019,Export,Economic Sector,M,"Professional, scientific and technical activities",225.06723590651345
+2020,Export,Economic Sector,M,"Professional, scientific and technical activities",467.7995950498786
+2021,Export,Economic Sector,M,"Professional, scientific and technical activities",756.0
+2022,Export,Economic Sector,M,"Professional, scientific and technical activities",956.8
+2023,Export,Economic Sector,M,"Professional, scientific and technical activities",1090.8162646254143
+2018,Export,Economic Sector,N,Administrative and support service activities,3158.406543070208
+2019,Export,Economic Sector,N,Administrative and support service activities,2812.9583312831896
+2020,Export,Economic Sector,N,Administrative and support service activities,8133.092959598476
+2021,Export,Economic Sector,N,Administrative and support service activities,21072.1
+2022,Export,Economic Sector,N,Administrative and support service activities,19078.7
+2023,Export,Economic Sector,N,Administrative and support service activities,23508.58727622501
+2018,Export,Economic Sector,O,Public administration and defence; compulsory social security,4.52225363609226
+2019,Export,Economic Sector,O,Public administration and defence; compulsory social security,2.674822837598632
+2020,Export,Economic Sector,O,Public administration and defence; compulsory social security,153.39986720960104
+2021,Export,Economic Sector,O,Public administration and defence; compulsory social security,70.9
+2022,Export,Economic Sector,O,Public administration and defence; compulsory social security,14.7
+2023,Export,Economic Sector,O,Public administration and defence; compulsory social security,110.89997262308924
+2018,Export,Economic Sector,P,Education,0.3876217402364795
+2019,Export,Economic Sector,P,Education,1.0189801286090026
+2020,Export,Economic Sector,P,Education,2.4999978358800696
+2021,Export,Economic Sector,P,Education,0.7
+2022,Export,Economic Sector,P,Education,0.6
+2023,Export,Economic Sector,P,Education,0.7535061251947913
+2018,Export,Economic Sector,Q,Human health and social work activities,0.452225363609226
+2019,Export,Economic Sector,Q,Human health and social work activities,0.95529387057094
+2020,Export,Economic Sector,Q,Human health and social work activities,17.499984851160484
+2021,Export,Economic Sector,Q,Human health and social work activities,2.2
+2022,Export,Economic Sector,Q,Human health and social work activities,1.8
+2023,Export,Economic Sector,Q,Human health and social work activities,1.4452697595061736
+2018,Export,Economic Sector,R,"Arts, entertainment and recreation",5.232893493192472
+2019,Export,Economic Sector,R,"Arts, entertainment and recreation",3.3753716760173207
+2020,Export,Economic Sector,R,"Arts, entertainment and recreation",3.699996797102503
+2021,Export,Economic Sector,R,"Arts, entertainment and recreation",9.8
+2022,Export,Economic Sector,R,"Arts, entertainment and recreation",20.1
+2023,Export,Economic Sector,R,"Arts, entertainment and recreation",22.632596724623543
+2018,Export,Economic Sector,S,Other service activities,436.0744577660394
+2019,Export,Economic Sector,S,Other service activities,529.1054317802245
+2020,Export,Economic Sector,S,Other service activities,601.9994788799206
+2021,Export,Economic Sector,S,Other service activities,522.4
+2022,Export,Economic Sector,S,Other service activities,1007.0
+2023,Export,Economic Sector,S,Other service activities,1341.2881464190932
+2018,Export,Economic Sector,T,Activities of extraterritorial organizations and bodies,13.049931921294808
+2019,Export,Economic Sector,T,Activities of extraterritorial organizations and bodies,39.80391127378917
+2020,Export,Economic Sector,T,Activities of extraterritorial organizations and bodies,165.69985656213098
+2021,Export,Economic Sector,T,Activities of extraterritorial organizations and bodies,161.4
+2022,Export,Economic Sector,T,Activities of extraterritorial organizations and bodies,89.4
+2023,Export,Economic Sector,T,Activities of extraterritorial organizations and bodies,27.940798801138698
+2018,Export,Economic Sector,U,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use,0.0
+2019,Export,Economic Sector,U,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use,0.0
+2020,Export,Economic Sector,U,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use,0.1999998268704055
+2021,Export,Economic Sector,U,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use,0.0
+2022,Export,Economic Sector,U,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use,0.0
+2023,Export,Economic Sector,U,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use,0.0
+2018,Export,Economic Sector,U/C,Unclassified,55.49451247718932
+2019,Export,Economic Sector,U/C,Unclassified,48.59261488304181
+2020,Export,Economic Sector,U/C,Unclassified,625.0994588834525
+2021,Export,Economic Sector,U/C,Unclassified,7195.6
+2022,Export,Economic Sector,U/C,Unclassified,457.7
+2023,Export,Economic Sector,U/C,Unclassified,23409.64650647737

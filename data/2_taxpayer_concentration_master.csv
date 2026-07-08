@@ -1,0 +1,92 @@
+year,dimension,category,value,unit
+2018,Taxpayer Size,Large,35248.129511068764,ZMW Million
+2019,Taxpayer Size,Large,39569.76047279679,ZMW Million
+2020,Taxpayer Size,Large,44706.45103896792,ZMW Million
+2021,Taxpayer Size,Large,66143.32037631233,ZMW Million
+2022,Taxpayer Size,Large,67451.77915820693,ZMW Million
+2023,Taxpayer Size,Large,66185.20035673476,ZMW Million
+2018,Taxpayer Size,Medium,687.1158629818831,ZMW Million
+2019,Taxpayer Size,Medium,783.5261949851331,ZMW Million
+2020,Taxpayer Size,Medium,939.5069974460685,ZMW Million
+2021,Taxpayer Size,Medium,1203.3548781936777,ZMW Million
+2022,Taxpayer Size,Medium,1588.7644630044097,ZMW Million
+2023,Taxpayer Size,Medium,2284.347747682385,ZMW Million
+2018,Taxpayer Size,Small,6595.638166193212,ZMW Million
+2019,Taxpayer Size,Small,7329.889663989413,ZMW Million
+2020,Taxpayer Size,Small,7889.834979737727,ZMW Million
+2021,Taxpayer Size,Small,9533.049532703471,ZMW Million
+2022,Taxpayer Size,Small,14981.531954769896,ZMW Million
+2023,Taxpayer Size,Small,14896.427354042098,ZMW Million
+2018,Taxpayer Size,Total,42530.883540243856,ZMW Million
+2019,Taxpayer Size,Total,47683.17633177134,ZMW Million
+2020,Taxpayer Size,Total,53535.793016151714,ZMW Million
+2021,Taxpayer Size,Total,76879.72478720949,ZMW Million
+2022,Taxpayer Size,Total,84022.07557598123,ZMW Million
+2023,Taxpayer Size,Total,83365.97545845924,ZMW Million
+2017,Taxpayer Population,Income Tax,29692.0,Count
+2018,Taxpayer Population,Income Tax,39505.0,Count
+2019,Taxpayer Population,Income Tax,46803.0,Count
+2020,Taxpayer Population,Income Tax,51535.0,Count
+2021,Taxpayer Population,Income Tax,59255.0,Count
+2022,Taxpayer Population,Income Tax,66817.0,Count
+2023,Taxpayer Population,Income Tax,69061.0,Count
+2017,Taxpayer Population,Pay As You Earn,21512.0,Count
+2018,Taxpayer Population,Pay As You Earn,25983.0,Count
+2019,Taxpayer Population,Pay As You Earn,29781.0,Count
+2020,Taxpayer Population,Pay As You Earn,34274.0,Count
+2021,Taxpayer Population,Pay As You Earn,39921.0,Count
+2022,Taxpayer Population,Pay As You Earn,48568.0,Count
+2023,Taxpayer Population,Pay As You Earn,56298.0,Count
+2017,Taxpayer Population,Turnover Tax,74556.0,Count
+2018,Taxpayer Population,Turnover Tax,88519.0,Count
+2019,Taxpayer Population,Turnover Tax,103542.0,Count
+2020,Taxpayer Population,Turnover Tax,116594.0,Count
+2021,Taxpayer Population,Turnover Tax,132714.0,Count
+2022,Taxpayer Population,Turnover Tax,170019.0,Count
+2023,Taxpayer Population,Turnover Tax,192771.0,Count
+2017,Taxpayer Population,Value Added Tax,11291.0,Count
+2018,Taxpayer Population,Value Added Tax,12566.0,Count
+2019,Taxpayer Population,Value Added Tax,13634.0,Count
+2020,Taxpayer Population,Value Added Tax,14998.0,Count
+2021,Taxpayer Population,Value Added Tax,16770.0,Count
+2022,Taxpayer Population,Value Added Tax,19260.0,Count
+2023,Taxpayer Population,Value Added Tax,21179.0,Count
+2018,Taxpayer Population,Excise Duty,266.0,Count
+2019,Taxpayer Population,Excise Duty,346.0,Count
+2020,Taxpayer Population,Excise Duty,352.0,Count
+2021,Taxpayer Population,Excise Duty,424.0,Count
+2022,Taxpayer Population,Excise Duty,520.0,Count
+2023,Taxpayer Population,Excise Duty,556.0,Count
+2013,Approved Mining Incentives,Mining,47.79875492454248,ZMW Million
+2014,Approved Mining Incentives,Mining,0.0,ZMW Million
+2015,Approved Mining Incentives,Mining,0.1463029387212619,ZMW Million
+2016,Approved Mining Incentives,Mining,0.5378112342549524,ZMW Million
+2017,Approved Mining Incentives,Mining,0.5070124075097422,ZMW Million
+2018,Approved Mining Incentives,Mining,700.8236347893253,ZMW Million
+2019,Approved Mining Incentives,Mining,993.334952783782,ZMW Million
+2020,Approved Mining Incentives,Mining,1638.1642454045614,ZMW Million
+2021,Approved Mining Incentives,Mining,2861.7845506965164,ZMW Million
+2022,Approved Mining Incentives,Mining,5973.446222774218,ZMW Million
+2023,Approved Mining Incentives,Mining,2600.426956724234,ZMW Million
+2013,Approved Mining Incentives,Non Mining,1.7268893917083563,ZMW Million
+2014,Approved Mining Incentives,Non Mining,3.4287943478965808,ZMW Million
+2015,Approved Mining Incentives,Non Mining,2.237439183674268,ZMW Million
+2016,Approved Mining Incentives,Non Mining,7.553003764532185,ZMW Million
+2017,Approved Mining Incentives,Non Mining,7.714334241920548,ZMW Million
+2018,Approved Mining Incentives,Non Mining,25.242518391254528,ZMW Million
+2019,Approved Mining Incentives,Non Mining,36.58270284426583,ZMW Million
+2020,Approved Mining Incentives,Non Mining,202.93596280802024,ZMW Million
+2021,Approved Mining Incentives,Non Mining,398.3862439077358,ZMW Million
+2022,Approved Mining Incentives,Non Mining,566.2169666951968,ZMW Million
+2023,Approved Mining Incentives,Non Mining,365.3143205655306,ZMW Million
+2013,Approved Mining Incentives,Total,49.52564431625083,ZMW Million
+2014,Approved Mining Incentives,Total,3.4287943478965808,ZMW Million
+2015,Approved Mining Incentives,Total,2.38374212239553,ZMW Million
+2016,Approved Mining Incentives,Total,8.090814998787137,ZMW Million
+2017,Approved Mining Incentives,Total,8.221346649430291,ZMW Million
+2018,Approved Mining Incentives,Total,726.0661531805798,ZMW Million
+2019,Approved Mining Incentives,Total,1029.9176556280477,ZMW Million
+2020,Approved Mining Incentives,Total,1841.1002082125815,ZMW Million
+2021,Approved Mining Incentives,Total,3260.170794604252,ZMW Million
+2022,Approved Mining Incentives,Total,6539.663189469415,ZMW Million
+2023,Approved Mining Incentives,Total,2965.7412772897646,ZMW Million

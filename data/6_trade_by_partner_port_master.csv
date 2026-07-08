@@ -1,0 +1,289 @@
+year,trade_direction,dimension_type,name,value_zmw_million
+2018,Import,Partner Country,South Africa,26739.97714768364
+2019,Import,Partner Country,South Africa,27338.226432200936
+2020,Import,Partner Country,South Africa,34575.98384741479
+2021,Import,Partner Country,South Africa,46719.37478975899
+2022,Import,Partner Country,South Africa,46438.47388097688
+2023,Import,Partner Country,South Africa,50439.15705230781
+2018,Import,Partner Country,China,16317.753544623303
+2019,Import,Partner Country,China,20840.67656894201
+2020,Import,Partner Country,China,20721.287581785054
+2021,Import,Partner Country,China,19961.701950274997
+2022,Import,Partner Country,China,21818.787728162155
+2023,Import,Partner Country,China,28999.069058503374
+2018,Import,Partner Country,DRC,14820.974790166863
+2019,Import,Partner Country,DRC,4483.286473237031
+2020,Import,Partner Country,DRC,7912.406969585047
+2021,Import,Partner Country,DRC,14279.55906901222
+2022,Import,Partner Country,DRC,14535.191824774169
+2023,Import,Partner Country,DRC,10456.833989232808
+2018,Import,Partner Country,United Arab Emirates,4399.640362604228
+2019,Import,Partner Country,United Arab Emirates,12100.436554620692
+2020,Import,Partner Country,United Arab Emirates,11016.554520743504
+2021,Import,Partner Country,United Arab Emirates,11876.498642459166
+2022,Import,Partner Country,United Arab Emirates,13649.092323155171
+2023,Import,Partner Country,United Arab Emirates,14832.118062135309
+2018,Import,Partner Country,India,4805.598375941622
+2019,Import,Partner Country,India,4648.300130819758
+2020,Import,Partner Country,India,5594.690200732881
+2021,Import,Partner Country,India,8914.224154096511
+2022,Import,Partner Country,India,10112.5943122359
+2023,Import,Partner Country,India,11454.75310746543
+2018,Import,Partner Country,United States of America,1920.61907502529
+2019,Import,Partner Country,United States of America,2537.2220812734954
+2020,Import,Partner Country,United States of America,2477.2034125834657
+2021,Import,Partner Country,United States of America,4729.318921870454
+2022,Import,Partner Country,United States of America,5660.696816177219
+2023,Import,Partner Country,United States of America,4214.237796451304
+2018,Import,Partner Country,United Kingdom,1937.0194230939212
+2019,Import,Partner Country,United Kingdom,1730.9982533496743
+2020,Import,Partner Country,United Kingdom,2694.039038706545
+2021,Import,Partner Country,United Kingdom,5086.3278990986855
+2022,Import,Partner Country,United Kingdom,5023.497174566089
+2023,Import,Partner Country,United Kingdom,3420.154351061935
+2018,Import,Partner Country,Kuwait,4569.769274496901
+2019,Import,Partner Country,Kuwait,1796.6048918327158
+2020,Import,Partner Country,Kuwait,151.21047479530392
+2021,Import,Partner Country,Kuwait,30.00075438892701
+2022,Import,Partner Country,Kuwait,3240.4981774024905
+2023,Import,Partner Country,Kuwait,409.4462707518247
+2018,Import,Partner Country,Mauritius,2141.8261793967727
+2019,Import,Partner Country,Mauritius,1703.1802409837644
+2020,Import,Partner Country,Mauritius,1778.79212107882
+2021,Import,Partner Country,Mauritius,2231.6561164776504
+2022,Import,Partner Country,Mauritius,3226.7981851079635
+2023,Import,Partner Country,Mauritius,3520.769569224707
+2018,Import,Partner Country,Japan,1654.755601213919
+2019,Import,Partner Country,Japan,3638.376663958468
+2020,Import,Partner Country,Japan,2084.6209049371905
+2021,Import,Partner Country,Japan,5142.929322379127
+2022,Import,Partner Country,Japan,842.0995263664981
+2023,Import,Partner Country,Japan,13777.482991202514
+2018,Import,Partner Country,Others,21286.46622575354
+2019,Import,Partner Country,Others,27791.09170878145
+2020,Import,Partner Country,Others,28304.010927637395
+2021,Import,Partner Country,Others,48055.208380183285
+2022,Import,Partner Country,Others,53247.87005107547
+2023,Import,Partner Country,Others,71899.77775166297
+2018,Import,Partner Country,Totals,100594.4
+2019,Import,Partner Country,Totals,108608.39999999998
+2020,Import,Partner Country,Totals,117310.8
+2021,Import,Partner Country,Totals,167026.80000000002
+2022,Import,Partner Country,Totals,177795.60000000003
+2023,Import,Partner Country,Totals,213423.8
+2018,Export,Partner Country,Switzerland,37052.69645209211
+2019,Export,Partner Country,Switzerland,36091.01027530407
+2020,Export,Partner Country,Switzerland,90944.99466864552
+2021,Export,Partner Country,Switzerland,124160.8741336461
+2022,Export,Partner Country,Switzerland,106737.87106759266
+2023,Export,Partner Country,Switzerland,130549.889389604
+2018,Export,Partner Country,China,9167.17623127032
+2019,Export,Partner Country,China,12993.504679122916
+2020,Export,Partner Country,China,27508.698805427677
+2021,Export,Partner Country,China,45053.701169488326
+2022,Export,Partner Country,China,65172.28233437672
+2023,Export,Partner Country,China,90571.33709445102
+2018,Export,Partner Country,South Africa (republic of),20714.815826641658
+2019,Export,Partner Country,South Africa (republic of),15005.800143479866
+2020,Export,Partner Country,South Africa (republic of),23911.31053004604
+2021,Export,Partner Country,South Africa (republic of),41016.66378820389
+2022,Export,Partner Country,South Africa (republic of),34034.590774571065
+2023,Export,Partner Country,South Africa (republic of),35605.32936954069
+2018,Export,Partner Country,DRC,6231.419924123514
+2019,Export,Partner Country,DRC,8077.127753124003
+2020,Export,Partner Country,DRC,17593.163068815116
+2021,Export,Partner Country,DRC,21594.46504702906
+2022,Export,Partner Country,DRC,27604.39251754302
+2023,Export,Partner Country,DRC,34788.35204987011
+2018,Export,Partner Country,"Tanzania, united",3251.756733107973
+2019,Export,Partner Country,"Tanzania, united",7152.239555925492
+2020,Export,Partner Country,"Tanzania, united",12355.58167312818
+2021,Export,Partner Country,"Tanzania, united",28371.65992557529
+2022,Export,Partner Country,"Tanzania, united",27860.692448070266
+2023,Export,Partner Country,"Tanzania, united",32668.81864398168
+2018,Export,Partner Country,United Kingdom,2388.986465087308
+2019,Export,Partner Country,United Kingdom,3587.578231778957
+2020,Export,Partner Country,United Kingdom,7579.4576702204995
+2021,Export,Partner Country,United Kingdom,15078.466117057682
+2022,Export,Partner Country,United Kingdom,21212.694250079145
+2023,Export,Partner Country,United Kingdom,12344.13365698598
+2018,Export,Partner Country,Singapore,5353.540522536255
+2019,Export,Partner Country,Singapore,5106.9055497318
+2020,Export,Partner Country,Singapore,18984.733022776836
+2021,Export,Partner Country,Singapore,36731.03026290833
+2022,Export,Partner Country,Singapore,24962.193233738548
+2023,Export,Partner Country,Singapore,12025.518020270076
+2018,Export,Partner Country,Zimbabwe,922.6902507121172
+2019,Export,Partner Country,Zimbabwe,807.5663617358598
+2020,Export,Partner Country,Zimbabwe,6626.752091107343
+2021,Export,Partner Country,Zimbabwe,5119.220595479277
+2022,Export,Partner Country,Zimbabwe,5392.398538334431
+2023,Export,Partner Country,Zimbabwe,7230.252669630548
+2018,Export,Partner Country,Hong Kong,1122.7248481023298
+2019,Export,Partner Country,Hong Kong,1092.7545456060045
+2020,Export,Partner Country,Hong Kong,3526.610148412891
+2021,Export,Partner Country,Hong Kong,16185.74894193104
+2022,Export,Partner Country,Hong Kong,13576.596319922712
+2023,Export,Partner Country,Hong Kong,6111.47832858361
+2018,Export,Partner Country,Namibia,152.18900776266344
+2019,Export,Partner Country,Namibia,424.7266881208936
+2020,Export,Partner Country,Namibia,1494.7380712381876
+2021,Export,Partner Country,Namibia,6316.60202282811
+2022,Export,Partner Country,Namibia,6442.398253721114
+2023,Export,Partner Country,Namibia,4945.884912525287
+2018,Export,Partner Country,Others,7351.30373856375
+2019,Export,Partner Country,Others,5183.486216070144
+2020,Export,Partner Country,Others,20514.56025018173
+2021,Export,Partner Country,Others,27851.367995852896
+2022,Export,Partner Country,Others,35925.39026205025
+2023,Export,Partner Country,Others,53478.005864557
+2018,Export,Partner Country,Total,93709.29999999996
+2019,Export,Partner Country,Total,95522.7
+2020,Export,Partner Country,Total,231040.6
+2021,Export,Partner Country,Total,367479.8
+2022,Export,Partner Country,Total,368921.5
+2023,Export,Partner Country,Total,420319.0000000001
+2018,Export,Border Post,Nakonde,28067.126777849448
+2019,Export,Border Post,Nakonde,25727.430624765428
+2020,Export,Border Post,Nakonde,66897.69720858405
+2021,Export,Border Post,Nakonde,134366.37927118773
+2022,Export,Border Post,Nakonde,120724.86727627229
+2023,Export,Border Post,Nakonde,146899.13800988573
+2018,Export,Border Post,Kazungula,7929.013032900069
+2019,Export,Border Post,Kazungula,8430.671523292312
+2020,Export,Border Post,Kazungula,6648.542479428815
+2021,Export,Border Post,Kazungula,40970.05336225418
+2022,Export,Border Post,Kazungula,40622.8889887445
+2023,Export,Border Post,Kazungula,65041.40714728673
+2018,Export,Border Post,Katima Mulilo,7861.15097622552
+2019,Export,Border Post,Katima Mulilo,8358.515921284314
+2020,Export,Border Post,Katima Mulilo,26409.527059033266
+2021,Export,Border Post,Katima Mulilo,35560.13874791283
+2022,Export,Border Post,Katima Mulilo,69796.18108102103
+2023,Export,Border Post,Katima Mulilo,53831.63011315616
+2018,Export,Border Post,Chirundu,14445.255561481266
+2019,Export,Border Post,Chirundu,15359.188363487568
+2020,Export,Border Post,Chirundu,43739.96381885675
+2021,Export,Border Post,Chirundu,45908.27542140425
+2022,Export,Border Post,Chirundu,18312.39503623535
+2023,Export,Border Post,Chirundu,43285.4290561934
+2018,Export,Border Post,Lusaka International Airport,2981.7980753859983
+2019,Export,Border Post,Lusaka International Airport,3170.452617249643
+2020,Export,Border Post,Lusaka International Airport,19788.076195577814
+2021,Export,Border Post,Lusaka International Airport,30102.124892730484
+2022,Export,Border Post,Lusaka International Airport,37259.18990051004
+2023,Export,Border Post,Lusaka International Airport,42258.87803421269
+2018,Export,Border Post,Kasumbalesa,5501.088147004351
+2019,Export,Border Post,Kasumbalesa,5849.134942222128
+2020,Export,Border Post,Kasumbalesa,14615.277018728142
+2021,Export,Border Post,Kasumbalesa,19251.89614384889
+2022,Export,Border Post,Kasumbalesa,24437.29337601811
+2023,Export,Border Post,Kasumbalesa,22357.021091663304
+2018,Export,Border Post,Victoria Falls,24721.159340289843
+2019,Export,Border Post,Victoria Falls,26285.2354017035
+2020,Export,Border Post,Victoria Falls,34821.82371048509
+2021,Export,Border Post,Victoria Falls,39163.48187569797
+2022,Export,Border Post,Victoria Falls,34713.09059065668
+2023,Export,Border Post,Victoria Falls,18242.983003798952
+2018,Export,Border Post,Chanida,458.8275687244025
+2019,Export,Border Post,Chanida,487.8570008266776
+2020,Export,Border Post,Chanida,12585.405201977745
+2021,Export,Border Post,Chanida,16657.337094242597
+2022,Export,Border Post,Chanida,17148.595351695323
+2023,Export,Border Post,Chanida,8687.56965809891
+2018,Export,Border Post,Mpulungu,277.9051302828354
+2019,Export,Border Post,Mpulungu,295.4878316293302
+2020,Export,Border Post,Mpulungu,724.075920646301
+2021,Export,Border Post,Mpulungu,731.8884484725386
+2022,Export,Border Post,Mpulungu,634.5998279851332
+2023,Export,Border Post,Mpulungu,3722.2560105467
+2018,Export,Border Post,Mwami Border Post,591.4523683528746
+2019,Export,Border Post,Mwami Border Post,628.8728015159536
+2020,Export,Border Post,Mwami Border Post,1925.4041462995667
+2021,Export,Border Post,Mwami Border Post,2431.3616253806945
+2022,Export,Border Post,Mwami Border Post,2040.2994469556684
+2023,Export,Border Post,Mwami Border Post,2688.960758934721
+2018,Export,Border Post,Others,874.5230215034206
+2019,Export,Border Post,Others,929.8529720231522
+2020,Export,Border Post,Others,2884.8072403824813
+2021,Export,Border Post,Others,2336.863116867708
+2022,Export,Border Post,Others,3232.0991239060018
+2023,Export,Border Post,Others,13303.727116222706
+2018,Export,Border Post,Total,93709.30000000002
+2019,Export,Border Post,Total,95522.7
+2020,Export,Border Post,Total,231040.6000000001
+2021,Export,Border Post,Total,367479.7999999999
+2022,Export,Border Post,Total,368921.50000000006
+2023,Export,Border Post,Total,420319.0
+2018,Import,Border Post,Nakonde,18624.713432559423
+2019,Import,Border Post,Nakonde,21038.615095184025
+2020,Import,Border Post,Nakonde,23640.602091332843
+2021,Import,Border Post,Nakonde,41634.21014876105
+2022,Import,Border Post,Nakonde,46615.4
+2023,Import,Border Post,Nakonde,56636.07728987301
+2018,Import,Border Post,Chirundu,28932.371965050872
+2019,Import,Border Post,Chirundu,35352.19426989665
+2020,Import,Border Post,Chirundu,40644.687832986056
+2021,Import,Border Post,Chirundu,47345.78851930868
+2022,Import,Border Post,Chirundu,43647.0
+2023,Import,Border Post,Chirundu,53568.90070905451
+2018,Import,Border Post,Kazungula,10128.406107231158
+2019,Import,Border Post,Kazungula,12371.237742103913
+2020,Import,Border Post,Kazungula,10572.698788536918
+2021,Import,Border Post,Kazungula,24350.40057443098
+2022,Import,Border Post,Kazungula,34946.7
+2023,Import,Border Post,Kazungula,47030.48067464735
+2018,Import,Border Post,Lusaka International Airport,8009.977362267162
+2019,Import,Border Post,Lusaka International Airport,13457.972823033124
+2020,Import,Border Post,Lusaka International Airport,10414.486767031576
+2021,Import,Border Post,Lusaka International Airport,12253.499491877246
+2022,Import,Border Post,Lusaka International Airport,12807.5
+2023,Import,Border Post,Lusaka International Airport,11449.588009425648
+2018,Import,Border Post,Katima mulilo,4619.936470611412
+2019,Import,Border Post,Katima mulilo,6566.116166781312
+2020,Import,Border Post,Katima mulilo,6335.016128672846
+2021,Import,Border Post,Katima mulilo,7952.209678837589
+2022,Import,Border Post,Katima mulilo,8357.2
+2023,Import,Border Post,Katima mulilo,10702.474402324731
+2018,Import,Border Post,Kasumbalesa,8215.092077739142
+2019,Import,Border Post,Kasumbalesa,1295.2610006547266
+2020,Import,Border Post,Kasumbalesa,5817.071717949443
+2021,Import,Border Post,Kasumbalesa,9606.073468784689
+2022,Import,Border Post,Kasumbalesa,11793.5
+2023,Import,Border Post,Kasumbalesa,10085.62606343674
+2018,Import,Border Post,Chanida,4598.830463657049
+2019,Import,Border Post,Chanida,3965.39289745651
+2020,Import,Border Post,Chanida,9330.412533363044
+2021,Import,Border Post,Chanida,11770.36179853834
+2022,Import,Border Post,Chanida,12370.2
+2023,Import,Border Post,Chanida,9942.905732062856
+2018,Import,Border Post,Victoria falls,5658.490737694421
+2019,Import,Border Post,Victoria falls,4079.007019666669
+2020,Import,Border Post,Victoria falls,3611.36984230193
+2021,Import,Border Post,Victoria falls,5109.161043201247
+2022,Import,Border Post,Victoria falls,2936.4
+2023,Import,Border Post,Victoria falls,3053.060486558204
+2018,Import,Border Post,Ndola Airport,4702.378713738316
+2019,Import,Border Post,Ndola Airport,6774.042011917685
+2020,Import,Border Post,Ndola Airport,4128.143757181889
+2021,Import,Border Post,Ndola Airport,1128.190718290978
+2022,Import,Border Post,Ndola Airport,96.1
+2023,Import,Border Post,Ndola Airport,1242.4406515685146
+2018,Import,Border Post,Lufuwa border post,5801.17923541406
+2019,Import,Border Post,Lufuwa border post,2969.269079487158
+2020,Import,Border Post,Lufuwa border post,205.42202052419685
+2021,Import,Border Post,Lufuwa border post,3008.876419500383
+2022,Import,Border Post,Lufuwa border post,2414.2
+2023,Import,Border Post,Lufuwa border post,197.1166408278065
+2018,Import,Border Post,Others,1303.023434036978
+2019,Import,Border Post,Others,739.2918938182179
+2020,Import,Border Post,Others,2610.8885201192675
+2021,Import,Border Post,Others,2868.0281384688574
+2022,Import,Border Post,Others,1811.4
+2023,Import,Border Post,Others,9515.129340220608
+2018,Import,Border Post,Total,100594.4
+2019,Import,Border Post,Total,108608.39999999998
+2020,Import,Border Post,Total,117310.8
+2021,Import,Border Post,Total,167026.80000000002
+2022,Import,Border Post,Total,177795.6
+2023,Import,Border Post,Total,213423.8

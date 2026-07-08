@@ -1,0 +1,370 @@
+year,tax_type,section,economic_sector,group,amount_zmw_million,pct_of_revenue
+2019,Total Domestic Tax,A,"Agriculture, forestry and fishing",Primary Sector,663.0,0.014
+2020,Total Domestic Tax,A,"Agriculture, forestry and fishing",Primary Sector,791.0,0.015
+2021,Total Domestic Tax,A,"Agriculture, forestry and fishing",Primary Sector,1008.5,0.013
+2022,Total Domestic Tax,A,"Agriculture, forestry and fishing",Primary Sector,1342.2,0.0159743876603746
+2023,Total Domestic Tax,A,"Agriculture, forestry and fishing",Primary Sector,1485.1,0.0178142168270038
+2019,Total Domestic Tax,B,Mining and quarrying,Primary Sector,19083.0,0.4
+2020,Total Domestic Tax,B,Mining and quarrying,Primary Sector,22596.0,0.422
+2021,Total Domestic Tax,B,Mining and quarrying,Primary Sector,39233.2,0.51
+2022,Total Domestic Tax,B,Mining and quarrying,Primary Sector,36675.1,0.4364940134726619
+2023,Total Domestic Tax,B,Mining and quarrying,Primary Sector,30921.1,0.3709078041407768
+2019,Total Domestic Tax,C,Manufacturing,Secondary Sector,3630.0,0.076
+2020,Total Domestic Tax,C,Manufacturing,Secondary Sector,3778.0,0.071
+2021,Total Domestic Tax,C,Manufacturing,Secondary Sector,4866.2,0.063
+2022,Total Domestic Tax,C,Manufacturing,Secondary Sector,6041.4,0.0719025969388969
+2023,Total Domestic Tax,C,Manufacturing,Secondary Sector,6701.0,0.0803804908475877
+2019,Total Domestic Tax,D,"Electricity, gas, steam and air conditioning supply",Secondary Sector,2167.0,0.045
+2020,Total Domestic Tax,D,"Electricity, gas, steam and air conditioning supply",Secondary Sector,1818.0,0.034
+2021,Total Domestic Tax,D,"Electricity, gas, steam and air conditioning supply",Secondary Sector,2214.3,0.029
+2022,Total Domestic Tax,D,"Electricity, gas, steam and air conditioning supply",Secondary Sector,3023.2,0.0359810525814667
+2023,Total Domestic Tax,D,"Electricity, gas, steam and air conditioning supply",Secondary Sector,2578.2,0.0309262768994554
+2019,Total Domestic Tax,E,"Water supply; sewerage, waste mgt",Secondary Sector,71.0,0.001
+2020,Total Domestic Tax,E,"Water supply; sewerage, waste mgt",Secondary Sector,60.0,0.001
+2021,Total Domestic Tax,E,"Water supply; sewerage, waste mgt",Secondary Sector,129.2,0.002
+2022,Total Domestic Tax,E,"Water supply; sewerage, waste mgt",Secondary Sector,104.5,0.0012437218823641
+2023,Total Domestic Tax,E,"Water supply; sewerage, waste mgt",Secondary Sector,81.5,0.0009776167742245
+2019,Total Domestic Tax,F,Construction,Secondary Sector,1311.0,0.027
+2020,Total Domestic Tax,F,Construction,Secondary Sector,1012.0,0.019
+2021,Total Domestic Tax,F,Construction,Secondary Sector,1415.0,0.018
+2022,Total Domestic Tax,F,Construction,Secondary Sector,1447.7,0.0172300111875461
+2023,Total Domestic Tax,F,Construction,Secondary Sector,1651.4,0.0198090348583355
+2019,Total Domestic Tax,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,Tertiary Sector,5421.0,0.114
+2020,Total Domestic Tax,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,Tertiary Sector,4805.0,0.09
+2021,Total Domestic Tax,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,Tertiary Sector,4829.7,0.063
+2022,Total Domestic Tax,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,Tertiary Sector,6425.4,0.0764728285449049
+2023,Total Domestic Tax,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,Tertiary Sector,7209.1,0.0864753016817407
+2019,Total Domestic Tax,H,Transportation and storage,Tertiary Sector,782.0,0.016
+2020,Total Domestic Tax,H,Transportation and storage,Tertiary Sector,746.0,0.014
+2021,Total Domestic Tax,H,Transportation and storage,Tertiary Sector,899.0,0.012
+2022,Total Domestic Tax,H,Transportation and storage,Tertiary Sector,1027.9,0.0122337006974363
+2023,Total Domestic Tax,H,Transportation and storage,Tertiary Sector,1402.1,0.0168186071060144
+2019,Total Domestic Tax,I,Accommodation and food service activities,Tertiary Sector,392.0,0.008
+2020,Total Domestic Tax,I,Accommodation and food service activities,Tertiary Sector,237.0,0.004
+2021,Total Domestic Tax,I,Accommodation and food service activities,Tertiary Sector,286.5,0.004
+2022,Total Domestic Tax,I,Accommodation and food service activities,Tertiary Sector,455.5,0.0054211992097307
+2023,Total Domestic Tax,I,Accommodation and food service activities,Tertiary Sector,658.0,0.0078929059808555
+2019,Total Domestic Tax,J,Information and communication,Tertiary Sector,1645.0,0.035
+2020,Total Domestic Tax,J,Information and communication,Tertiary Sector,2159.0,0.04
+2021,Total Domestic Tax,J,Information and communication,Tertiary Sector,2805.0,0.036
+2022,Total Domestic Tax,J,Information and communication,Tertiary Sector,3122.9,0.0371676465687558
+2023,Total Domestic Tax,J,Information and communication,Tertiary Sector,3795.6,0.0455293524938224
+2019,Total Domestic Tax,K,Financial and insurance activities,Tertiary Sector,3281.0,0.069
+2020,Total Domestic Tax,K,Financial and insurance activities,Tertiary Sector,3650.0,0.068
+2021,Total Domestic Tax,K,Financial and insurance activities,Tertiary Sector,4648.5,0.06
+2022,Total Domestic Tax,K,Financial and insurance activities,Tertiary Sector,6459.5,0.0768786746328342
+2023,Total Domestic Tax,K,Financial and insurance activities,Tertiary Sector,7157.0,0.0858503466641076
+2019,Total Domestic Tax,L,Real estate activities,Tertiary Sector,440.0,0.009
+2020,Total Domestic Tax,L,Real estate activities,Tertiary Sector,230.0,0.004
+2021,Total Domestic Tax,L,Real estate activities,Tertiary Sector,402.0,0.005
+2022,Total Domestic Tax,L,Real estate activities,Tertiary Sector,382.3,0.0045499988098355
+2023,Total Domestic Tax,L,Real estate activities,Tertiary Sector,494.5,0.0059316747834848
+2019,Total Domestic Tax,M,"Professional, scientific and technical activities",Tertiary Sector,1095.0,0.023
+2020,Total Domestic Tax,M,"Professional, scientific and technical activities",Tertiary Sector,1390.0,0.026
+2021,Total Domestic Tax,M,"Professional, scientific and technical activities",Tertiary Sector,1855.5,0.024
+2022,Total Domestic Tax,M,"Professional, scientific and technical activities",Tertiary Sector,2230.8,0.0265501892361524
+2023,Total Domestic Tax,M,"Professional, scientific and technical activities",Tertiary Sector,2443.0,0.0293045126310486
+2019,Total Domestic Tax,N,Administrative and support service activities,Tertiary Sector,1915.0,0.04
+2020,Total Domestic Tax,N,Administrative and support service activities,Tertiary Sector,2193.0,0.041
+2021,Total Domestic Tax,N,Administrative and support service activities,Tertiary Sector,2603.2,0.034
+2022,Total Domestic Tax,N,Administrative and support service activities,Tertiary Sector,3389.8,0.0403441955678274
+2023,Total Domestic Tax,N,Administrative and support service activities,Tertiary Sector,3757.3,0.0450699325864261
+2019,Total Domestic Tax,O,Public administration and defence;,Tertiary Sector,2717.0,0.057
+2020,Total Domestic Tax,O,Public administration and defence;,Tertiary Sector,3848.0,0.072
+2021,Total Domestic Tax,O,Public administration and defence;,Tertiary Sector,4885.5,0.064
+2022,Total Domestic Tax,O,Public administration and defence;,Tertiary Sector,6167.1,0.0733986336911761
+2023,Total Domestic Tax,O,Public administration and defence;,Tertiary Sector,6299.3,0.075561979703956
+2019,Total Domestic Tax,P,Education,Tertiary Sector,1056.0,0.022
+2020,Total Domestic Tax,P,Education,Tertiary Sector,1829.0,0.034
+2021,Total Domestic Tax,P,Education,Tertiary Sector,1498.7,0.019
+2022,Total Domestic Tax,P,Education,Tertiary Sector,1988.2,0.0236628502058984
+2023,Total Domestic Tax,P,Education,Tertiary Sector,2333.1,0.0279862293980759
+2019,Total Domestic Tax,Q,Human health and social work activities,Tertiary Sector,186.0,0.004
+2020,Total Domestic Tax,Q,Human health and social work activities,Tertiary Sector,258.0,0.005
+2021,Total Domestic Tax,Q,Human health and social work activities,Tertiary Sector,351.6,0.005
+2022,Total Domestic Tax,Q,Human health and social work activities,Tertiary Sector,470.1,0.0055949632239175
+2023,Total Domestic Tax,Q,Human health and social work activities,Tertiary Sector,529.2,0.0063479116186454
+2019,Total Domestic Tax,R,"Arts, entertainment and recreation",Tertiary Sector,133.0,0.003
+2020,Total Domestic Tax,R,"Arts, entertainment and recreation",Tertiary Sector,72.0,0.001
+2021,Total Domestic Tax,R,"Arts, entertainment and recreation",Tertiary Sector,159.5,0.002
+2022,Total Domestic Tax,R,"Arts, entertainment and recreation",Tertiary Sector,367.6,0.004375044631168
+2023,Total Domestic Tax,R,"Arts, entertainment and recreation",Tertiary Sector,568.4,0.0068181272941007
+2019,Total Domestic Tax,S,Other service activities,Tertiary Sector,1519.0,0.032
+2020,Total Domestic Tax,S,Other service activities,Tertiary Sector,1774.0,0.033
+2021,Total Domestic Tax,S,Other service activities,Tertiary Sector,2393.8,0.031
+2022,Total Domestic Tax,S,Other service activities,Tertiary Sector,2592.0,0.0308490633405536
+2023,Total Domestic Tax,S,Other service activities,Tertiary Sector,2998.6,0.0359691001127558
+2019,Total Domestic Tax,T,Activities of extraterritorial organizations and bodies,Tertiary Sector,33.0,0.001
+2020,Total Domestic Tax,T,Activities of extraterritorial organizations and bodies,Tertiary Sector,41.0,0.001
+2021,Total Domestic Tax,T,Activities of extraterritorial organizations and bodies,Tertiary Sector,83.2,0.001
+2022,Total Domestic Tax,T,Activities of extraterritorial organizations and bodies,Tertiary Sector,80.9,0.0009628430649115
+2023,Total Domestic Tax,T,Activities of extraterritorial organizations and bodies,Tertiary Sector,68.7,0.0008240769618309
+2019,Total Domestic Tax,U,Activities of households as employers; undifferentiated goods- and services,Tertiary Sector,0.0,0.0
+2020,Total Domestic Tax,U,Activities of households as employers; undifferentiated goods- and services,Tertiary Sector,0.0,0.0
+2021,Total Domestic Tax,U,Activities of households as employers; undifferentiated goods- and services,Tertiary Sector,0.3,0.0
+2022,Total Domestic Tax,U,Activities of households as employers; undifferentiated goods- and services,Tertiary Sector,0.2,2.3803289614624743e-06
+2023,Total Domestic Tax,U,Activities of households as employers; undifferentiated goods- and services,Tertiary Sector,0.2,2.3990595686490897e-06
+2019,Total Domestic Tax,U/C,Unclassified/Individual,Tertiary Sector,142.0,0.003
+2020,Total Domestic Tax,U/C,Unclassified/Individual,Tertiary Sector,251.0,0.005
+2021,Total Domestic Tax,U/C,Unclassified/Individual,Tertiary Sector,310.4,0.004
+2022,Total Domestic Tax,U/C,Unclassified/Individual,Tertiary Sector,227.7,0.002710004522625
+2023,Total Domestic Tax,U/C,Unclassified/Individual,Tertiary Sector,233.6,0.0028021015761821
+2018,Company Income Tax,A,"Agriculture, forestry and fishing",Primary Sector,102.6,0.0169491525423728
+2019,Company Income Tax,A,"Agriculture, forestry and fishing",Primary Sector,110.5,0.014
+2020,Company Income Tax,A,"Agriculture, forestry and fishing",Primary Sector,148.5,0.0159680638722554
+2021,Company Income Tax,A,"Agriculture, forestry and fishing",Primary Sector,235.0,0.012012012012012
+2022,Company Income Tax,A,"Agriculture, forestry and fishing",Primary Sector,462.7,0.0219820419022281
+2023,Company Income Tax,A,"Agriculture, forestry and fishing",Primary Sector,435.70740885082574,0.0291379561212638
+2018,Company Income Tax,B,Mining and quarrying,Primary Sector,2645.7,0.4267198404785643
+2019,Company Income Tax,B,Mining and quarrying,Primary Sector,3147.0,0.407
+2020,Company Income Tax,B,Mining and quarrying,Primary Sector,5246.4,0.5508982035928143
+2021,Company Income Tax,B,Mining and quarrying,Primary Sector,12685.0,0.6506506506506506
+2022,Company Income Tax,B,Mining and quarrying,Primary Sector,12211.4,0.5801415744215878
+2023,Company Income Tax,B,Mining and quarrying,Primary Sector,5299.420099946797,0.3543990008057467
+2018,Company Income Tax,C,Manufacturing,Secondary Sector,285.2,0.0458624127617148
+2019,Company Income Tax,C,Manufacturing,Secondary Sector,569.9,0.074
+2020,Company Income Tax,C,Manufacturing,Secondary Sector,474.9,0.0499001996007983
+2021,Company Income Tax,C,Manufacturing,Secondary Sector,733.1,0.038038038038038
+2022,Company Income Tax,C,Manufacturing,Secondary Sector,782.9,0.0371941659936339
+2023,Company Income Tax,C,Manufacturing,Secondary Sector,1023.6689577357756,0.0684579159483999
+2018,Company Income Tax,D,"Electricity, gas, steam and air conditioning supply",Secondary Sector,101.9,0.0159521435692921
+2019,Company Income Tax,D,"Electricity, gas, steam and air conditioning supply",Secondary Sector,354.3,0.046
+2020,Company Income Tax,D,"Electricity, gas, steam and air conditioning supply",Secondary Sector,286.4,0.029940119760479
+2021,Company Income Tax,D,"Electricity, gas, steam and air conditioning supply",Secondary Sector,703.8,0.036036036036036
+2022,Company Income Tax,D,"Electricity, gas, steam and air conditioning supply",Secondary Sector,729.1,0.0346382250938286
+2023,Company Income Tax,D,"Electricity, gas, steam and air conditioning supply",Secondary Sector,181.37510494986265,0.0121294697821586
+2018,Company Income Tax,E,"Water supply; sewerage, waste mgt",Secondary Sector,1.4,0.0
+2019,Company Income Tax,E,"Water supply; sewerage, waste mgt",Secondary Sector,2.8,0.0
+2020,Company Income Tax,E,"Water supply; sewerage, waste mgt",Secondary Sector,1.8,0.0
+2021,Company Income Tax,E,"Water supply; sewerage, waste mgt",Secondary Sector,29.2,0.001001001001001
+2022,Company Income Tax,E,"Water supply; sewerage, waste mgt",Secondary Sector,3.5,0.0001662786830728
+2023,Company Income Tax,E,"Water supply; sewerage, waste mgt",Secondary Sector,2.517734700882481,0.0001683736419189
+2018,Company Income Tax,F,Construction,Secondary Sector,134.0,0.0219341974077766
+2019,Company Income Tax,F,Construction,Secondary Sector,254.7,0.033
+2020,Company Income Tax,F,Construction,Secondary Sector,262.0,0.0279441117764471
+2021,Company Income Tax,F,Construction,Secondary Sector,462.3,0.024024024024024
+2022,Company Income Tax,F,Construction,Secondary Sector,355.3,0.0168796617416504
+2023,Company Income Tax,F,Construction,Secondary Sector,367.5050368548317,0.024576918869621
+2018,Company Income Tax,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,Tertiary Sector,592.4,0.0957128614157527
+2019,Company Income Tax,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,Tertiary Sector,946.3,0.122
+2020,Company Income Tax,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,Tertiary Sector,760.4,0.0798403193612774
+2021,Company Income Tax,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,Tertiary Sector,1149.3,0.059059059059059
+2022,Company Income Tax,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,Tertiary Sector,1347.2,0.0640030405244904
+2023,Company Income Tax,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,Tertiary Sector,1673.314551983751,0.1119029995872021
+2018,Company Income Tax,H,Transportation and storage,Tertiary Sector,164.6,0.0269192422731804
+2019,Company Income Tax,H,Transportation and storage,Tertiary Sector,147.2,0.019
+2020,Company Income Tax,H,Transportation and storage,Tertiary Sector,110.9,0.0119760479041916
+2021,Company Income Tax,H,Transportation and storage,Tertiary Sector,163.6,0.008008008008008
+2022,Company Income Tax,H,Transportation and storage,Tertiary Sector,158.2,0.0075157964748919
+2023,Company Income Tax,H,Transportation and storage,Tertiary Sector,259.2260031347227,0.0173357527354239
+2018,Company Income Tax,I,Accommodation and food services,Tertiary Sector,35.4,0.0059820538384845
+2019,Company Income Tax,I,Accommodation and food services,Tertiary Sector,74.7,0.01
+2020,Company Income Tax,I,Accommodation and food services,Tertiary Sector,36.9,0.0039920159680638
+2021,Company Income Tax,I,Accommodation and food services,Tertiary Sector,26.4,0.001001001001001
+2022,Company Income Tax,I,Accommodation and food services,Tertiary Sector,32.1,0.0015250130647536
+2023,Company Income Tax,I,Accommodation and food services,Tertiary Sector,84.0098533153576,0.0056181634049165
+2018,Company Income Tax,J,Information and communication,Tertiary Sector,220.2,0.0358923230309072
+2019,Company Income Tax,J,Information and communication,Tertiary Sector,226.7,0.029
+2020,Company Income Tax,J,Information and communication,Tertiary Sector,299.9,0.0319361277445109
+2021,Company Income Tax,J,Information and communication,Tertiary Sector,294.5,0.015015015015015
+2022,Company Income Tax,J,Information and communication,Tertiary Sector,504.3,0.0239583828210366
+2023,Company Income Tax,J,Information and communication,Tertiary Sector,622.6094885305397,0.0416370426321958
+2018,Company Income Tax,K,Financial and insurance activities,Tertiary Sector,1096.7,0.1764705882352941
+2019,Company Income Tax,K,Financial and insurance activities,Tertiary Sector,1077.7,0.139
+2020,Company Income Tax,K,Financial and insurance activities,Tertiary Sector,1039.2,0.1087824351297404
+2021,Company Income Tax,K,Financial and insurance activities,Tertiary Sector,1609.8,0.082082082082082
+2022,Company Income Tax,K,Financial and insurance activities,Tertiary Sector,2651.2,0.1259537270179105
+2023,Company Income Tax,K,Financial and insurance activities,Tertiary Sector,2886.7953018256344,0.193054589219677
+2018,Company Income Tax,L,Real estate activities,Tertiary Sector,17.0,0.0029910269192422
+2019,Company Income Tax,L,Real estate activities,Tertiary Sector,26.0,0.003
+2020,Company Income Tax,L,Real estate activities,Tertiary Sector,22.8,0.0019960079840319
+2021,Company Income Tax,L,Real estate activities,Tertiary Sector,38.4,0.002002002002002
+2022,Company Income Tax,L,Real estate activities,Tertiary Sector,82.3,0.0039099244619696
+2023,Company Income Tax,L,Real estate activities,Tertiary Sector,39.62170139911345,0.0026497033866423
+2018,Company Income Tax,M,"Professional, scientific and technical activities",Tertiary Sector,126.9,0.0209371884346959
+2019,Company Income Tax,M,"Professional, scientific and technical activities",Tertiary Sector,152.3,0.02
+2020,Company Income Tax,M,"Professional, scientific and technical activities",Tertiary Sector,179.1,0.0189620758483033
+2021,Company Income Tax,M,"Professional, scientific and technical activities",Tertiary Sector,423.2,0.022022022022022
+2022,Company Income Tax,M,"Professional, scientific and technical activities",Tertiary Sector,624.0,0.0296451137821274
+2023,Company Income Tax,M,"Professional, scientific and technical activities",Tertiary Sector,817.8037233872338,0.05469066746125
+2018,Company Income Tax,N,Administrative and support service activities,Tertiary Sector,492.6,0.0797607178464606
+2019,Company Income Tax,N,Administrative and support service activities,Tertiary Sector,419.8,0.054
+2020,Company Income Tax,N,Administrative and support service activities,Tertiary Sector,302.4,0.0319361277445109
+2021,Company Income Tax,N,Administrative and support service activities,Tertiary Sector,521.9,0.027027027027027
+2022,Company Income Tax,N,Administrative and support service activities,Tertiary Sector,624.0,0.0296451137821274
+2023,Company Income Tax,N,Administrative and support service activities,Tertiary Sector,739.2058091499329,0.0494344277697798
+2018,Company Income Tax,O,Public administration and defence; compulsory social security,Tertiary Sector,0.7,0.0
+2019,Company Income Tax,O,Public administration and defence; compulsory social security,Tertiary Sector,0.1,0.0
+2021,Company Income Tax,O,Public administration and defence; compulsory social security,Tertiary Sector,0.1,0.0
+2022,Company Income Tax,O,Public administration and defence; compulsory social security,Tertiary Sector,0.6,2.850491709819944e-05
+2023,Company Income Tax,O,Public administration and defence; compulsory social security,Tertiary Sector,0.4271208698834568,2.8563730871515192e-05
+2018,Company Income Tax,P,Education,Tertiary Sector,60.0,0.0099700897308075
+2019,Company Income Tax,P,Education,Tertiary Sector,42.1,0.005
+2020,Company Income Tax,P,Education,Tertiary Sector,46.1,0.0049900199600798
+2021,Company Income Tax,P,Education,Tertiary Sector,46.9,0.002002002002002
+2022,Company Income Tax,P,Education,Tertiary Sector,49.4,0.002346904841085
+2023,Company Income Tax,P,Education,Tertiary Sector,55.76068694208504,0.0037289989024865
+2018,Company Income Tax,Q,Human health and social work activities,Tertiary Sector,5.1,0.0009970089730807
+2019,Company Income Tax,Q,Human health and social work activities,Tertiary Sector,7.0,0.001
+2020,Company Income Tax,Q,Human health and social work activities,Tertiary Sector,6.6,0.0009980039920159
+2021,Company Income Tax,Q,Human health and social work activities,Tertiary Sector,9.0,0.0
+2022,Company Income Tax,Q,Human health and social work activities,Tertiary Sector,29.7,0.0014109933963608
+2023,Company Income Tax,Q,Human health and social work activities,Tertiary Sector,28.002569606969143,0.0018726733305787
+2018,Company Income Tax,R,"Arts, entertainment and recreation",Tertiary Sector,7.9,0.0009970089730807
+2019,Company Income Tax,R,"Arts, entertainment and recreation",Tertiary Sector,21.5,0.003
+2020,Company Income Tax,R,"Arts, entertainment and recreation",Tertiary Sector,6.5,0.0009980039920159
+2021,Company Income Tax,R,"Arts, entertainment and recreation",Tertiary Sector,2.3,0.0
+2022,Company Income Tax,R,"Arts, entertainment and recreation",Tertiary Sector,4.0,0.0001900327806546
+2023,Company Income Tax,R,"Arts, entertainment and recreation",Tertiary Sector,13.032959802640052,0.0008715798793991
+2018,Company Income Tax,S,Other service activities,Tertiary Sector,97.0,0.0159521435692921
+2019,Company Income Tax,S,Other service activities,Tertiary Sector,160.4,0.021
+2020,Company Income Tax,S,Other service activities,Tertiary Sector,277.9,0.028942115768463
+2021,Company Income Tax,S,Other service activities,Tertiary Sector,368.8,0.019019019019019
+2022,Company Income Tax,S,Other service activities,Tertiary Sector,372.5,0.0176968026984654
+2023,Company Income Tax,S,Other service activities,Tertiary Sector,398.1409202984701,0.0266256952029666
+2018,Company Income Tax,T,Activities of extraterritorial organizations and bodies,Tertiary Sector,0.0,0.0
+2019,Company Income Tax,T,Activities of extraterritorial organizations and bodies,Tertiary Sector,0.1,0.0
+2020,Company Income Tax,T,Activities of extraterritorial organizations and bodies,Tertiary Sector,0.1,0.0
+2021,Company Income Tax,T,Activities of extraterritorial organizations and bodies,Tertiary Sector,0.0,0.0
+2023,Company Income Tax,T,Activities of extraterritorial organizations and bodies,Tertiary Sector,0.00841047008373,5.624506337986827e-07
+2018,Company Income Tax,U,Activities of households as employers; undifferentiated goods and services,Tertiary Sector,0.0,0.0
+2021,Company Income Tax,U,Activities of households as employers; undifferentiated goods and services,Tertiary Sector,0.0,0.0
+2023,Company Income Tax,U,Activities of households as employers; undifferentiated goods and services,Tertiary Sector,0.0023149063619914,1.548094859769438e-07
+2018,Company Income Tax,U/C,Unclassified/Individual,Unclassified,0.1,0.0
+2019,Company Income Tax,U/C,Unclassified/Individual,Unclassified,0.2,0.0
+2020,Company Income Tax,U/C,Unclassified/Individual,Unclassified,4.0,0.0
+2021,Company Income Tax,U/C,Unclassified/Individual,Unclassified,17.0,0.001001001001001
+2022,Company Income Tax,U/C,Unclassified/Individual,Unclassified,24.6,0.0011687016010261
+2023,Company Income Tax,U/C,Unclassified/Individual,Unclassified,25.103386816242725,0.0016787903273805
+2018,Domestic VAT,A,"Agriculture, forestry and fishing",Primary Sector,312.2485455090327,0.020154708097156
+2019,Domestic VAT,A,"Agriculture, forestry and fishing",Primary Sector,124.11958409436004,0.0074938035732727
+2020,Domestic VAT,A,"Agriculture, forestry and fishing",Primary Sector,142.8745592928354,0.0088933164281833
+2021,Domestic VAT,A,"Agriculture, forestry and fishing",Primary Sector,170.1943068981007,0.0090630115839729
+2022,Domestic VAT,A,"Agriculture, forestry and fishing",Primary Sector,220.57932420050335,0.01001001001001
+2023,Domestic VAT,A,"Agriculture, forestry and fishing",Primary Sector,372.8867719774593,0.0143436194585258
+2018,Domestic VAT,B,Mining and quarrying,Primary Sector,3443.2487147015595,0.2222513883534169
+2019,Domestic VAT,B,Mining and quarrying,Primary Sector,8304.893756418753,0.5014135598471547
+2020,Domestic VAT,B,Mining and quarrying,Primary Sector,8212.134801444608,0.5111694741290828
+2021,Domestic VAT,B,Mining and quarrying,Primary Sector,9625.44656698084,0.5125643467597865
+2022,Domestic VAT,B,Mining and quarrying,Primary Sector,11403.951061166024,0.5175175175175173
+2023,Domestic VAT,B,Mining and quarrying,Primary Sector,11424.048754337267,0.4394422659159536
+2018,Domestic VAT,C,Manufacturing,Secondary Sector,1894.2061745267124,0.1222653334098944
+2019,Domestic VAT,C,Manufacturing,Secondary Sector,1466.4499009666984,0.088537901476815
+2020,Domestic VAT,C,Manufacturing,Secondary Sector,1344.5533882669956,0.0836925677715389
+2021,Domestic VAT,C,Manufacturing,Secondary Sector,1910.9454183860923,0.1017596932519156
+2022,Domestic VAT,C,Manufacturing,Secondary Sector,2404.3146337854864,0.109109109109109
+2023,Domestic VAT,C,Manufacturing,Secondary Sector,3019.815228521264,0.1161614831313691
+2018,Domestic VAT,D,"Electricity, gas, steam and air conditioning supply",Secondary Sector,702.4003707889392,0.0453378395006029
+2019,Domestic VAT,D,"Electricity, gas, steam and air conditioning supply",Secondary Sector,639.8412668430188,0.0386308478777238
+2020,Domestic VAT,D,"Electricity, gas, steam and air conditioning supply",Secondary Sector,841.340072848645,0.0523697397814405
+2021,Domestic VAT,D,"Electricity, gas, steam and air conditioning supply",Secondary Sector,447.34451407900514,0.0238215283872694
+2022,Domestic VAT,D,"Electricity, gas, steam and air conditioning supply",Secondary Sector,308.8110538807047,0.014014014014014
+2023,Domestic VAT,D,"Electricity, gas, steam and air conditioning supply",Secondary Sector,734.6070672496807,0.0282577045259467
+2018,Domestic VAT,E,"Water supply; sewerage, waste management and remediation activities",Secondary Sector,29.356700859823587,0.0018948870860574
+2019,Domestic VAT,E,"Water supply; sewerage, waste management and remediation activities",Secondary Sector,21.70221840754099,0.0013102860683672
+2020,Domestic VAT,E,"Water supply; sewerage, waste management and remediation activities",Secondary Sector,12.318444691235635,0.0007667693050775
+2021,Domestic VAT,E,"Water supply; sewerage, waste management and remediation activities",Secondary Sector,3.156075746049945,0.000168064088439
+2022,Domestic VAT,E,"Water supply; sewerage, waste management and remediation activities",Secondary Sector,0.0,0.0
+2023,Domestic VAT,E,"Water supply; sewerage, waste management and remediation activities",Secondary Sector,6.083674423219268,0.0002340171799966
+2018,Domestic VAT,F,Construction,Secondary Sector,599.4612898518953,0.0386934302378042
+2019,Domestic VAT,F,Construction,Secondary Sector,377.9179412347655,0.0228170505008778
+2020,Domestic VAT,F,Construction,Secondary Sector,638.3282245119822,0.0397331401316186
+2021,Domestic VAT,F,Construction,Secondary Sector,416.95267356148713,0.02220313346156
+2022,Domestic VAT,F,Construction,Secondary Sector,507.33244566115775,0.023023023023023
+2023,Domestic VAT,F,Construction,Secondary Sector,733.0779200204394,0.0281988837052564
+2018,Domestic VAT,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,Tertiary Sector,3405.7585555948585,0.2198315109058544
+2019,Domestic VAT,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,Tertiary Sector,2422.6304006565824,0.1462679438190642
+2020,Domestic VAT,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,Tertiary Sector,2044.9588143726064,0.1272897421964619
+2021,Domestic VAT,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,Tertiary Sector,2241.982696638442,0.1193877487504123
+2022,Domestic VAT,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,Tertiary Sector,2007.2718502245805,0.091091091091091
+2023,Domestic VAT,G,Wholesale and retail trade; repair of motor vehicles and motorcycles,Tertiary Sector,3209.424608603214,0.1234550773214759
+2018,Domestic VAT,H,Transportation and storage,Tertiary Sector,473.9010281657236,0.0305888915320695
+2019,Domestic VAT,H,Transportation and storage,Tertiary Sector,222.68828050693537,0.0134449550759062
+2020,Domestic VAT,H,Transportation and storage,Tertiary Sector,196.22215441235983,0.0122139708989917
+2021,Domestic VAT,H,Transportation and storage,Tertiary Sector,235.0691972335718,0.0125176622907757
+2022,Domestic VAT,H,Transportation and storage,Tertiary Sector,308.8110538807047,0.014014014014014
+2023,Domestic VAT,H,Transportation and storage,Tertiary Sector,424.2642320683448,0.0163199264548325
+2018,Domestic VAT,I,Accommodation and food service activities,Tertiary Sector,188.7216483845802,0.0121814169817976
+2019,Domestic VAT,I,Accommodation and food service activities,Tertiary Sector,161.5372020383962,0.0097529174842507
+2020,Domestic VAT,I,Accommodation and food service activities,Tertiary Sector,159.2668203386529,0.0099136629837589
+2021,Domestic VAT,I,Accommodation and food service activities,Tertiary Sector,95.8511893244798,0.0051041686118528
+2022,Domestic VAT,I,Accommodation and food service activities,Tertiary Sector,154.40552694035236,0.007007007007007
+2023,Domestic VAT,I,Accommodation and food service activities,Tertiary Sector,304.53503632711966,0.0117143728368262
+2018,Domestic VAT,J,Information and communication,Tertiary Sector,779.0327977087385,0.0502842330629086
+2019,Domestic VAT,J,Information and communication,Tertiary Sector,418.97041349336513,0.0252956211917794
+2020,Domestic VAT,J,Information and communication,Tertiary Sector,419.0211107569919,0.0260822314798043
+2021,Domestic VAT,J,Information and communication,Tertiary Sector,708.1298840581691,0.0377086017690301
+2022,Domestic VAT,J,Information and communication,Tertiary Sector,1191.128350682718,0.054054054054054
+2023,Domestic VAT,J,Information and communication,Tertiary Sector,1308.4877590327296,0.0503328406694976
+2018,Domestic VAT,K,Financial and insurance activities,Tertiary Sector,510.1203344213501,0.0329267392356468
+2019,Domestic VAT,K,Financial and insurance activities,Tertiary Sector,344.7766224843334,0.0208161210368687
+2020,Domestic VAT,K,Financial and insurance activities,Tertiary Sector,347.05035515937885,0.0216023667210046
+2021,Domestic VAT,K,Financial and insurance activities,Tertiary Sector,552.5470389473367,0.0294236646685713
+2022,Domestic VAT,K,Financial and insurance activities,Tertiary Sector,705.8538374416107,0.032032032032032
+2023,Domestic VAT,K,Financial and insurance activities,Tertiary Sector,727.1663947196174,0.0279714884858315
+2018,Domestic VAT,L,Real estate activities,Tertiary Sector,83.11377646027977,0.00536474525663
+2019,Domestic VAT,L,Real estate activities,Tertiary Sector,83.38783427528065,0.0050345967158938
+2020,Domestic VAT,L,Real estate activities,Tertiary Sector,76.14156757968485,0.0047394795628811
+2021,Domestic VAT,L,Real estate activities,Tertiary Sector,92.46133018983356,0.0049236553316775
+2022,Domestic VAT,L,Real estate activities,Tertiary Sector,220.57932420050335,0.01001001001001
+2023,Domestic VAT,L,Real estate activities,Tertiary Sector,141.96681092193913,0.0054609550797577
+2018,Domestic VAT,M,"Professional, scientific and technical activities",Tertiary Sector,887.5636311905105,0.057289573199242
+2019,Domestic VAT,M,"Professional, scientific and technical activities",Tertiary Sector,537.5308086360399,0.0324537849839925
+2020,Domestic VAT,M,"Professional, scientific and technical activities",Tertiary Sector,422.7069446016136,0.0263116585159693
+2021,Domestic VAT,M,"Professional, scientific and technical activities",Tertiary Sector,546.0011040666404,0.029075087299957
+2022,Domestic VAT,M,"Professional, scientific and technical activities",Tertiary Sector,595.564175341359,0.027027027027027
+2023,Domestic VAT,M,"Professional, scientific and technical activities",Tertiary Sector,858.5572095698515,0.0330256228509715
+2018,Domestic VAT,N,Administrative and support service activities,Tertiary Sector,1511.8065516383608,0.097582583444757
+2019,Domestic VAT,N,Administrative and support service activities,Tertiary Sector,861.8881024709136,0.0520370752865847
+2020,Domestic VAT,N,Administrative and support service activities,Tertiary Sector,612.1394050896702,0.0381030006641308
+2021,Domestic VAT,N,Administrative and support service activities,Tertiary Sector,1010.7624805960694,0.0538240804715753
+2022,Domestic VAT,N,Administrative and support service activities,Tertiary Sector,904.3752292220638,0.041041041041041
+2023,Domestic VAT,N,Administrative and support service activities,Tertiary Sector,1417.2920954773276,0.0545181540532963
+2018,Domestic VAT,O,Public administration and defence,Tertiary Sector,8.514714102199914,0.0005495992847006
+2019,Domestic VAT,O,Public administration and defence,Tertiary Sector,47.57382852884601,0.0028723019725291
+2020,Domestic VAT,O,Public administration and defence,Tertiary Sector,51.89266070717375,0.0032300911670591
+2021,Domestic VAT,O,Public administration and defence,Tertiary Sector,90.82484646965952,0.004836510989524
+2022,Domestic VAT,O,Public administration and defence,Tertiary Sector,286.7531214606543,0.013013013013013
+2023,Domestic VAT,O,Public administration and defence,Tertiary Sector,212.54768657860825,0.0081759487388248
+2018,Domestic VAT,P,Education,Tertiary Sector,1.143767565967153,7.382676958665214e-05
+2019,Domestic VAT,P,Education,Tertiary Sector,1.4967047177614472,9.036455643912009e-05
+2020,Domestic VAT,P,Education,Tertiary Sector,0.969956274900444,6.0375535832880505e-05
+2021,Domestic VAT,P,Education,Tertiary Sector,11.922952818410902,0.0006349087785475
+2022,Domestic VAT,P,Education,Tertiary Sector,22.05793242005033,0.001001001001001
+2023,Domestic VAT,P,Education,Tertiary Sector,9.765644291623996,0.0003756493820994
+2018,Domestic VAT,Q,Human health and social work activities,Tertiary Sector,5.464667259620841,0.0003527278991362
+2019,Domestic VAT,Q,Human health and social work activities,Tertiary Sector,4.597021633124446,0.0002775482804915
+2020,Domestic VAT,Q,Human health and social work activities,Tertiary Sector,5.237763884462398,0.0003260278934975
+2021,Domestic VAT,Q,Human health and social work activities,Tertiary Sector,6.429043186398036,0.0003423527727462
+2022,Domestic VAT,Q,Human health and social work activities,Tertiary Sector,0.0,0.0
+2023,Domestic VAT,Q,Human health and social work activities,Tertiary Sector,10.467892306286393,0.0004026623496938
+2018,Domestic VAT,R,"Arts, entertainment and recreation",Tertiary Sector,43.33608222164434,0.0027972142698942
+2019,Domestic VAT,R,"Arts, entertainment and recreation",Tertiary Sector,47.3600135691658,0.0028593927501807
+2020,Domestic VAT,R,"Arts, entertainment and recreation",Tertiary Sector,52.76562135458416,0.0032844291493086
+2021,Domestic VAT,R,"Arts, entertainment and recreation",Tertiary Sector,15.780378730249724,0.0008403204421952
+2022,Domestic VAT,R,"Arts, entertainment and recreation",Tertiary Sector,22.05793242005033,0.001001001001001
+2023,Domestic VAT,R,"Arts, entertainment and recreation",Tertiary Sector,87.47964949674264,0.0033650290035559
+2018,Domestic VAT,S,Other service activities,Tertiary Sector,598.6987781412507,0.0386442123914131
+2019,Domestic VAT,S,Other service activities,Tertiary Sector,465.6889821834904,0.0281162862749147
+2020,Domestic VAT,S,Other service activities,Tertiary Sector,477.0244959960384,0.0296926885226106
+2021,Domestic VAT,S,Other service activities,Tertiary Sector,583.5233379363453,0.0310731825736214
+2022,Domestic VAT,S,Other service activities,Tertiary Sector,705.8538374416107,0.032032032032032
+2023,Domestic VAT,S,Other service activities,Tertiary Sector,915.62232890417,0.0352207137407505
+2018,Domestic VAT,T,Activities of extraterritorial organizations and bodies,Tertiary Sector,7.8792876766626065,0.000508584412708
+2019,Domestic VAT,T,Activities of extraterritorial organizations and bodies,Tertiary Sector,7.162801149286928,0.0004324589486729
+2020,Domestic VAT,T,Activities of extraterritorial organizations and bodies,Tertiary Sector,7.371667689243374,0.0004588540723298
+2021,Domestic VAT,T,Activities of extraterritorial organizations and bodies,Tertiary Sector,9.23444384955354,0.0004917430735809
+2022,Domestic VAT,T,Activities of extraterritorial organizations and bodies,Tertiary Sector,66.173797260151,0.003003003003003
+2023,Domestic VAT,T,Activities of extraterritorial organizations and bodies,Tertiary Sector,39.05576068215018,0.0015023353226428
+2018,Domestic VAT,U,Activities of households as employers; undifferentiated goods- and services,Tertiary Sector,0.0,0.0
+2019,Domestic VAT,U,Activities of households as employers; undifferentiated goods- and services,Tertiary Sector,0.1069074798401033,6.454611174222864e-06
+2020,Domestic VAT,U,Activities of households as employers; undifferentiated goods- and services,Tertiary Sector,0.0969956274900444,6.03755358328805e-06
+2021,Domestic VAT,U,Activities of households as employers; undifferentiated goods- and services,Tertiary Sector,0.1168916942981461,6.224595868113262e-06
+2022,Domestic VAT,U,Activities of households as employers; undifferentiated goods- and services,Tertiary Sector,0.0,0.0
+2023,Domestic VAT,U,Activities of households as employers; undifferentiated goods- and services,Tertiary Sector,0.070266190525721,2.7028888484200324e-06
+2018,Domestic VAT,U/C,Unclassified/Individual,Unclassified,6.6084348255879934,0.0004265546687228
+2019,Domestic VAT,U/C,Unclassified/Individual,Unclassified,0.6414448790406203,3.872766704533718e-05
+2020,Domestic VAT,U/C,Unclassified/Individual,Unclassified,0.969956274900444,6.0375535832880505e-05
+2021,Domestic VAT,U/C,Unclassified/Individual,Unclassified,4.324992689031406,0.0002303100471201
+2022,Domestic VAT,U/C,Unclassified/Individual,Unclassified,0.0,0.0
+2023,Domestic VAT,U/C,Unclassified/Individual,Unclassified,39.477208300414894,0.001518546904046
